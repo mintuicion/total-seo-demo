@@ -1,0 +1,2278 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Total SEO 0.18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: total-seo-demo/src/Addon.php:192
+msgid "%1$s needs the Total SEO plugin (version %2$s or later) to be installed and active. Until then it does nothing."
+msgstr "%1$s benötigt das Plugin Total SEO (Version %2$s oder neuer), installiert und aktiv. Bis dahin tut es nichts."
+
+#: total-seo-demo/src/Admin/Admin.php:46
+msgid "Working…"
+msgstr "Wird verarbeitet…"
+
+#: total-seo-demo/src/Admin/Admin.php:61
+msgid "General"
+msgstr "Allgemein"
+
+#: total-seo-demo/src/Admin/Admin.php:62
+msgid "SEO checklist"
+msgstr "SEO-Checkliste"
+
+#: total-seo-demo/src/Admin/Admin.php:63 total-seo-demo/src/Admin/Admin.php:722
+msgid "Content types"
+msgstr "Inhaltstypen"
+
+#: total-seo-demo/src/Admin/Admin.php:64 total-seo-demo/src/Modules/Metabox/Metabox.php:125
+msgid "Social"
+msgstr "Social Media"
+
+#: total-seo-demo/src/Admin/Admin.php:65
+msgid "Sitemap & robots"
+msgstr "Sitemap & robots"
+
+#: total-seo-demo/src/Admin/Admin.php:68 total-seo-demo/src/Modules/Metabox/Metabox.php:127
+msgid "Schema"
+msgstr "Schema"
+
+#: total-seo-demo/src/Admin/Admin.php:74
+msgid "Audit"
+msgstr "Audit"
+
+#: total-seo-demo/src/Admin/Admin.php:77 total-seo-demo/src/Admin/Admin.php:552
+msgid "Images"
+msgstr "Bilder"
+
+#: total-seo-demo/src/Admin/Admin.php:83
+msgid "AI autopilot"
+msgstr "KI-Autopilot"
+
+#: total-seo-demo/src/Admin/Admin.php:89
+msgid "Links"
+msgstr "Links"
+
+#: total-seo-demo/src/Admin/Admin.php:95 total-seo-demo/src/Admin/Admin.php:618
+msgid "Import"
+msgstr "Import"
+
+#: total-seo-demo/src/Admin/Admin.php:98 total-seo-demo/src/Admin/Admin.php:416 total-seo-demo/src/Admin/Admin.php:786
+msgid "Redirects"
+msgstr "Weiterleitungen"
+
+#: total-seo-demo/src/Admin/Admin.php:99
+msgid "404 log"
+msgstr "404-Protokoll"
+
+#: total-seo-demo/src/Admin/Admin.php:101
+msgid "Help"
+msgstr "Hilfe"
+
+#: total-seo-demo/src/Admin/Admin.php:149
+#, php-format
+msgid "Another SEO plugin is active (%s). Import its data in the Import tab, then deactivate it, or the page will have duplicate titles, descriptions and structured data."
+msgstr "Ein anderes SEO-Plugin ist aktiv (%s). Importiere seine Daten im Tab „Import“ und deaktiviere es danach, sonst enthält die Seite doppelte Titel, Beschreibungen und strukturierte Daten."
+
+#: total-seo-demo/src/Admin/Admin.php:157
+msgid "Settings saved."
+msgstr "Einstellungen gespeichert."
+
+#: total-seo-demo/src/Admin/Admin.php:158
+msgid "Redirect added."
+msgstr "Weiterleitung hinzugefügt."
+
+#: total-seo-demo/src/Admin/Admin.php:159
+msgid "Deleted."
+msgstr "Gelöscht."
+
+#: total-seo-demo/src/Admin/Admin.php:160
+msgid "The .htaccess file was updated and the site responds correctly."
+msgstr "Die .htaccess-Datei wurde aktualisiert und die Website antwortet korrekt."
+
+#: total-seo-demo/src/Admin/Admin.php:223
+msgid "Meta tags (title, description, canonical, robots, Open Graph, Twitter)"
+msgstr "Meta-Tags (Titel, Beschreibung, Canonical, Robots, Open Graph, Twitter)"
+
+#: total-seo-demo/src/Admin/Admin.php:224
+msgid "Editor panel with SEO and readability analysis"
+msgstr "Editor-Bereich mit SEO- und Lesbarkeitsanalyse"
+
+#: total-seo-demo/src/Admin/Admin.php:225
+msgid "XML sitemap"
+msgstr "XML-Sitemap"
+
+#: total-seo-demo/src/Admin/Admin.php:226
+msgid "robots.txt"
+msgstr "robots.txt"
+
+#: total-seo-demo/src/Admin/Admin.php:227
+msgid "Redirects and 404 log"
+msgstr "Weiterleitungen und 404-Protokoll"
+
+#: total-seo-demo/src/Admin/Admin.php:228
+msgid "llms.txt for AI assistants"
+msgstr "llms.txt für KI-Assistenten"
+
+#: total-seo-demo/src/Admin/Admin.php:229
+msgid "Structured data (schema.org)"
+msgstr "Strukturierte Daten (schema.org)"
+
+#: total-seo-demo/src/Admin/Admin.php:230
+msgid "WooCommerce (only active when WooCommerce is installed)"
+msgstr "WooCommerce (nur aktiv, wenn WooCommerce installiert ist)"
+
+#: total-seo-demo/src/Admin/Admin.php:231
+msgid "Image alt text, title and caption"
+msgstr "Alternativtext, Titel und Beschriftung von Bildern"
+
+#: total-seo-demo/src/Admin/Admin.php:232
+msgid "IndexNow (notify search engines of changes)"
+msgstr "IndexNow (Suchmaschinen über Änderungen informieren)"
+
+#: total-seo-demo/src/Admin/Admin.php:233
+msgid "Import from Yoast SEO, Rank Math and All in One SEO"
+msgstr "Import aus Yoast SEO, Rank Math und All in One SEO"
+
+#: total-seo-demo/src/Admin/Admin.php:234
+msgid "AI assistant (optional, uses your own API key)"
+msgstr "KI-Assistent (optional, nutzt deinen eigenen API-Schlüssel)"
+
+#: total-seo-demo/src/Admin/Admin.php:235
+msgid "AI autopilot: fills SEO fields and writes blog posts from a topic queue"
+msgstr "KI-Autopilot: füllt SEO-Felder aus und schreibt Blogbeiträge aus einer Themenwarteschlange"
+
+#: total-seo-demo/src/Admin/Admin.php:236
+msgid "Broken link checker"
+msgstr "Prüfung auf defekte Links"
+
+#: total-seo-demo/src/Admin/Admin.php:237
+msgid "Breadcrumbs: [tseo_breadcrumbs] shortcode and template function"
+msgstr "Breadcrumbs: Shortcode [tseo_breadcrumbs] und Template-Funktion"
+
+#: total-seo-demo/src/Admin/Admin.php:238
+msgid "hreflang for translations outside Polylang and WPML"
+msgstr "hreflang für Übersetzungen außerhalb von Polylang und WPML"
+
+#: total-seo-demo/src/Admin/Admin.php:239
+msgid "Site audit with score (runs only when you press the button)"
+msgstr "Website-Audit mit Bewertung (läuft nur, wenn du auf den Button klickst)"
+
+#: total-seo-demo/src/Admin/Admin.php:240
+msgid "Content tools: table of contents, related posts, share buttons, reading time, FAQ"
+msgstr "Inhaltswerkzeuge: Inhaltsverzeichnis, ähnliche Beiträge, Teilen-Buttons, Lesezeit, FAQ"
+
+#: total-seo-demo/src/Admin/Admin.php:241
+msgid "Google: PageSpeed, Core Web Vitals, Search Console and GA4 (read-only)"
+msgstr "Google: PageSpeed, Core Web Vitals, Search Console und GA4 (nur lesend)"
+
+#: total-seo-demo/src/Admin/Admin.php:252
+msgid "Modules"
+msgstr "Module"
+
+#: total-seo-demo/src/Admin/Admin.php:256
+msgid "A disabled module loads no code at all."
+msgstr "Ein deaktiviertes Modul lädt überhaupt keinen Code."
+
+#: total-seo-demo/src/Admin/Admin.php:258
+msgid "Title separator"
+msgstr "Titeltrenner"
+
+#: total-seo-demo/src/Admin/Admin.php:265
+msgid "Title template (content)"
+msgstr "Titelvorlage (Inhalte)"
+
+#: total-seo-demo/src/Admin/Admin.php:266
+msgid "Title template (home page)"
+msgstr "Titelvorlage (Startseite)"
+
+#: total-seo-demo/src/Admin/Admin.php:267
+msgid "Title template (categories, tags, taxonomies)"
+msgstr "Titelvorlage (Kategorien, Schlagwörter, Taxonomien)"
+
+#: total-seo-demo/src/Admin/Admin.php:268
+msgid "Default meta description"
+msgstr "Standard-Meta-Beschreibung"
+
+#: total-seo-demo/src/Admin/Admin.php:275
+#, php-format
+msgid "Variables: %%title%%, %%sitename%%, %%tagline%%, %%sep%%, %%excerpt%%, %%category%%, %%date%%, %%author%%, %%term%%."
+msgstr "Variablen: %%title%%, %%sitename%%, %%tagline%%, %%sep%%, %%excerpt%%, %%category%%, %%date%%, %%author%%, %%term%%."
+
+#: total-seo-demo/src/Admin/Admin.php:277
+msgid "Uninstall"
+msgstr "Deinstallation"
+
+#: total-seo-demo/src/Admin/Admin.php:278
+msgid "Delete all plugin data when the plugin is deleted"
+msgstr "Alle Plugin-Daten löschen, wenn das Plugin gelöscht wird"
+
+#: total-seo-demo/src/Admin/Admin.php:287
+msgid "Do not index these content types"
+msgstr "Diese Inhaltstypen nicht indexieren"
+
+#: total-seo-demo/src/Admin/Admin.php:291
+msgid "You can override this for each item in the editor panel."
+msgstr "Du kannst das für jeden Eintrag im Editor-Bereich überschreiben."
+
+#: total-seo-demo/src/Admin/Admin.php:292
+msgid "Do not index these taxonomies"
+msgstr "Diese Taxonomien nicht indexieren"
+
+#: total-seo-demo/src/Admin/Admin.php:296
+msgid "Other archives"
+msgstr "Weitere Archive"
+
+#: total-seo-demo/src/Admin/Admin.php:297
+msgid "Author archives"
+msgstr "Autorenarchive"
+
+#: total-seo-demo/src/Admin/Admin.php:298
+msgid "Date archives"
+msgstr "Datumsarchive"
+
+#: total-seo-demo/src/Admin/Admin.php:299
+msgid "Search results"
+msgstr "Suchergebnisse"
+
+#: total-seo-demo/src/Admin/Admin.php:302
+msgid "Breadcrumbs"
+msgstr "Breadcrumbs"
+
+#: total-seo-demo/src/Admin/Admin.php:304
+msgid "Separator. Add [tseo_breadcrumbs] to a page, or echo tseo_breadcrumbs(); to your theme."
+msgstr "Trennzeichen. Füge [tseo_breadcrumbs] auf einer Seite ein oder echo tseo_breadcrumbs(); in deinem Theme."
+
+#: total-seo-demo/src/Admin/Admin.php:307
+msgid "Language versions (hreflang)"
+msgstr "Sprachversionen (hreflang)"
+
+#: total-seo-demo/src/Admin/Admin.php:309
+msgid "A multilingual plugin is active and already prints the hreflang tags, so this module stays silent."
+msgstr "Ein mehrsprachiges Plugin ist aktiv und gibt die hreflang-Tags bereits aus, daher bleibt dieses Modul stumm."
+
+#: total-seo-demo/src/Admin/Admin.php:311
+msgid "Language of this site"
+msgstr "Sprache dieser Website"
+
+#: total-seo-demo/src/Admin/Admin.php:313
+msgid "For example es-ES. Set the translated pages in the \"language versions\" box of each page."
+msgstr "Zum Beispiel de-DE. Lege die übersetzten Seiten im Feld „Sprachversionen“ jeder Seite fest."
+
+#: total-seo-demo/src/Admin/Admin.php:314
+msgid "Home page versions"
+msgstr "Versionen der Startseite"
+
+#: total-seo-demo/src/Admin/Admin.php:326
+msgid "Output Open Graph and Twitter Card tags"
+msgstr "Open-Graph- und Twitter-Card-Tags ausgeben"
+
+#: total-seo-demo/src/Admin/Admin.php:327
+msgid "Twitter card type"
+msgstr "Twitter-Card-Typ"
+
+#: total-seo-demo/src/Admin/Admin.php:328
+msgid "Summary with large image"
+msgstr "Zusammenfassung mit großem Bild"
+
+#: total-seo-demo/src/Admin/Admin.php:328
+msgid "Summary"
+msgstr "Zusammenfassung"
+
+#: total-seo-demo/src/Admin/Admin.php:331
+msgid "Twitter / X username"
+msgstr "Twitter- / X-Benutzername"
+
+#: total-seo-demo/src/Admin/Admin.php:333
+msgid "Default social image"
+msgstr "Standard-Social-Bild"
+
+#: total-seo-demo/src/Admin/Admin.php:335 total-seo-demo/src/Admin/Admin.php:677 total-seo-demo/src/Modules/Metabox/Metabox.php:165
+msgid "Select image"
+msgstr "Bild auswählen"
+
+#: total-seo-demo/src/Admin/Admin.php:336
+msgid "Used when a page has no social image and no featured image. Recommended size: 1200×630 px."
+msgstr "Wird verwendet, wenn eine Seite weder ein Social-Bild noch ein Beitragsbild hat. Empfohlene Größe: 1200×630 px."
+
+#: total-seo-demo/src/Admin/Admin.php:354
+msgid "Updated automatically when you publish, edit or delete content."
+msgstr "Wird automatisch aktualisiert, wenn du Inhalte veröffentlichst, bearbeitest oder löschst."
+
+#: total-seo-demo/src/Admin/Admin.php:357
+msgid "Virtual file, generated on request from these settings."
+msgstr "Virtuelle Datei, die bei Anfrage aus diesen Einstellungen erzeugt wird."
+
+#: total-seo-demo/src/Admin/Admin.php:360
+msgid "Key file. Changed URLs are sent to search engines automatically when you publish, update or remove content."
+msgstr "Schlüsseldatei. Geänderte URLs werden automatisch an Suchmaschinen gesendet, wenn du Inhalte veröffentlichst, aktualisierst oder entfernst."
+
+#: total-seo-demo/src/Admin/Admin.php:365
+msgid "A physical robots.txt file exists in your site root and overrides the virtual one. Delete it to use these settings."
+msgstr "Im Stammverzeichnis deiner Website existiert eine physische robots.txt-Datei, die die virtuelle überschreibt. Lösche sie, um diese Einstellungen zu verwenden."
+
+#: total-seo-demo/src/Admin/Admin.php:368
+msgid "Search engines are discouraged from indexing this site (Settings → Reading)."
+msgstr "Suchmaschinen wird davon abgeraten, diese Website zu indexieren (Einstellungen → Lesen)."
+
+#: total-seo-demo/src/Admin/Admin.php:373
+msgid "Post types in the sitemap"
+msgstr "Beitragstypen in der Sitemap"
+
+#: total-seo-demo/src/Admin/Admin.php:377
+msgid "Leave all unchecked to include every public type (except those set to noindex)."
+msgstr "Lass alles deaktiviert, um jeden öffentlichen Typ aufzunehmen (außer jene mit noindex)."
+
+#: total-seo-demo/src/Admin/Admin.php:378
+msgid "Taxonomies in the sitemap"
+msgstr "Taxonomien in der Sitemap"
+
+#: total-seo-demo/src/Admin/Admin.php:382
+msgid "URLs per sitemap"
+msgstr "URLs pro Sitemap"
+
+#: total-seo-demo/src/Admin/Admin.php:384
+msgid "Block AI crawlers"
+msgstr "KI-Crawler blockieren"
+
+#: total-seo-demo/src/Admin/Admin.php:388
+msgid "Adds a \"Disallow: /\" group for each checked crawler. Well-behaved bots respect it; it is not a security measure."
+msgstr "Fügt für jeden angehakten Crawler eine Gruppe \"Disallow: /\" hinzu. Gut erzogene Bots halten sich daran; es ist keine Sicherheitsmaßnahme."
+
+#: total-seo-demo/src/Admin/Admin.php:389
+msgid "Extra robots.txt rules"
+msgstr "Zusätzliche robots.txt-Regeln"
+
+#: total-seo-demo/src/Admin/Admin.php:401
+msgid "Add redirect"
+msgstr "Weiterleitung hinzufügen"
+
+#: total-seo-demo/src/Admin/Admin.php:405
+msgid "/old-url/"
+msgstr "/alte-url/"
+
+#: total-seo-demo/src/Admin/Admin.php:406
+msgid "/new-url/ or https://…"
+msgstr "/neue-url/ oder https://…"
+
+#: total-seo-demo/src/Admin/Admin.php:411
+msgid "Regular expression"
+msgstr "Regulärer Ausdruck"
+
+#: total-seo-demo/src/Admin/Admin.php:412
+msgid "Add"
+msgstr "Hinzufügen"
+
+#: total-seo-demo/src/Admin/Admin.php:413
+msgid "Regular expressions can use groups in the target, e.g. source ^/blog/(.*)$ and target /news/$1. A 410 code needs no target."
+msgstr "Reguläre Ausdrücke können im Ziel Gruppen verwenden, z. B. Quelle ^/blog/(.*)$ und Ziel /news/$1. Ein 410-Code braucht kein Ziel."
+
+#: total-seo-demo/src/Admin/Admin.php:419
+msgid "Search"
+msgstr "Suchen"
+
+#: total-seo-demo/src/Admin/Admin.php:422 total-seo-demo/src/Admin/Admin.php:614 total-seo-demo/src/Admin/Admin.php:624
+msgid "Source"
+msgstr "Quelle"
+
+#: total-seo-demo/src/Admin/Admin.php:422
+msgid "Target"
+msgstr "Ziel"
+
+#: total-seo-demo/src/Admin/Admin.php:422
+msgid "Code"
+msgstr "Code"
+
+#: total-seo-demo/src/Admin/Admin.php:422 total-seo-demo/src/Admin/Admin.php:459
+msgid "Hits"
+msgstr "Aufrufe"
+
+#: total-seo-demo/src/Admin/Admin.php:424
+msgid "No redirects yet."
+msgstr "Noch keine Weiterleitungen."
+
+#: total-seo-demo/src/Admin/Admin.php:436 total-seo-demo/src/Admin/Admin.php:767
+msgid "Enable"
+msgstr "Aktivieren"
+
+#: total-seo-demo/src/Admin/Admin.php:436
+msgid "Disable"
+msgstr "Deaktivieren"
+
+#: total-seo-demo/src/Admin/Admin.php:437 total-seo-demo/src/Admin/Admin.php:473
+msgid "Delete"
+msgstr "Löschen"
+
+#: total-seo-demo/src/Admin/Admin.php:447
+msgid "Options"
+msgstr "Optionen"
+
+#: total-seo-demo/src/Admin/Admin.php:449
+msgid "Create a 301 redirect automatically when the URL of published content changes"
+msgstr "Automatisch eine 301-Weiterleitung erstellen, wenn sich die URL veröffentlichter Inhalte ändert"
+
+#: total-seo-demo/src/Admin/Admin.php:450
+msgid "Log 404 errors (kept for 90 days)"
+msgstr "404-Fehler protokollieren (90 Tage aufbewahrt)"
+
+#: total-seo-demo/src/Admin/Admin.php:458
+msgid "Clear log"
+msgstr "Protokoll leeren"
+
+#: total-seo-demo/src/Admin/Admin.php:459
+msgid "Last seen (UTC)"
+msgstr "Zuletzt gesehen (UTC)"
+
+#: total-seo-demo/src/Admin/Admin.php:459
+msgid "Referrer"
+msgstr "Referrer"
+
+#: total-seo-demo/src/Admin/Admin.php:461
+msgid "No 404 errors logged."
+msgstr "Keine 404-Fehler protokolliert."
+
+#: total-seo-demo/src/Admin/Admin.php:471
+msgid "Redirect"
+msgstr "Weiterleiten"
+
+#: total-seo-demo/src/Admin/Admin.php:495
+msgid "Reads your published content and checks every link, in small steps, only while you keep this page open. Links that block automatic checks (error 401, 403, 429) are not reported."
+msgstr "Liest deine veröffentlichten Inhalte und prüft jeden Link in kleinen Schritten, nur solange du diese Seite geöffnet lässt. Links, die automatische Prüfungen blockieren (Fehler 401, 403, 429), werden nicht gemeldet."
+
+#: total-seo-demo/src/Admin/Admin.php:495
+msgid "Scan links"
+msgstr "Links scannen"
+
+#: total-seo-demo/src/Admin/Admin.php:498
+msgid "Ignore links containing"
+msgstr "Links ignorieren, die Folgendes enthalten"
+
+#: total-seo-demo/src/Admin/Admin.php:498
+msgid "One part of an address per line, for example facebook.com"
+msgstr "Ein Teil einer Adresse pro Zeile, zum Beispiel facebook.com"
+
+#: total-seo-demo/src/Admin/Admin.php:502
+msgid "Broken links"
+msgstr "Defekte Links"
+
+#: total-seo-demo/src/Admin/Admin.php:504
+msgid "No broken links found yet."
+msgstr "Noch keine defekten Links gefunden."
+
+#: total-seo-demo/src/Admin/Admin.php:507
+msgid "Link"
+msgstr "Link"
+
+#: total-seo-demo/src/Admin/Admin.php:507
+msgid "Problem"
+msgstr "Problem"
+
+#: total-seo-demo/src/Admin/Admin.php:507
+msgid "Found in"
+msgstr "Gefunden in"
+
+#: total-seo-demo/src/Admin/Admin.php:510
+msgid "No answer"
+msgstr "Keine Antwort"
+
+#: total-seo-demo/src/Admin/Admin.php:533
+msgid "Optional. When on, a \"Write with AI\" button appears next to the SEO title, meta description and focus keyword in the editor. Only the text of the page you are editing is sent, and only when you click. Without a key the plugin keeps working with automatic defaults."
+msgstr "Optional. Wenn aktiviert, erscheint im Editor neben SEO-Titel, Meta-Beschreibung und Fokus-Keyword ein Button \"Mit KI schreiben\". Es wird nur der Text der Seite gesendet, die du gerade bearbeitest, und nur, wenn du klickst. Ohne Schlüssel funktioniert das Plugin weiter mit automatischen Standardwerten."
+
+#: total-seo-demo/src/Admin/Admin.php:535
+msgid "Provider"
+msgstr "Anbieter"
+
+#: total-seo-demo/src/Admin/Admin.php:539
+msgid "API key"
+msgstr "API-Schlüssel"
+
+#: total-seo-demo/src/Admin/Admin.php:541
+msgid "Saved (leave empty to keep it)"
+msgstr "Gespeichert (leer lassen, um ihn zu behalten)"
+
+#: total-seo-demo/src/Admin/Admin.php:542
+msgid "Stored encrypted in the database and never shown again. Create it in your provider account; the provider bills you directly. Use a key with a spending limit."
+msgstr "Wird verschlüsselt in der Datenbank gespeichert und nie wieder angezeigt. Erstelle ihn in deinem Anbieterkonto; der Anbieter rechnet direkt mit dir ab. Verwende einen Schlüssel mit Ausgabenlimit."
+
+#: total-seo-demo/src/Admin/Admin.php:544
+msgid "Delete the saved key"
+msgstr "Gespeicherten Schlüssel löschen"
+
+#: total-seo-demo/src/Admin/Admin.php:546
+msgid "Model"
+msgstr "Modell"
+
+#: total-seo-demo/src/Admin/Admin.php:548
+msgid "Leave empty for the suggested model of the provider. Model names change over time: if you get an error, check the current name in your provider documentation."
+msgstr "Leer lassen für das vorgeschlagene Modell des Anbieters. Modellnamen ändern sich im Lauf der Zeit: Wenn du einen Fehler erhältst, prüfe den aktuellen Namen in der Dokumentation deines Anbieters."
+
+#: total-seo-demo/src/Admin/Admin.php:549
+msgid "Endpoint (OpenAI-compatible only)"
+msgstr "Endpoint (nur OpenAI-kompatibel)"
+
+#: total-seo-demo/src/Admin/Admin.php:551
+msgid "Base URL that serves /chat/completions, for example a local Ollama (http://localhost:11434/v1) or Azure/OpenRouter/Groq."
+msgstr "Basis-URL, die /chat/completions bereitstellt, zum Beispiel ein lokales Ollama (http://localhost:11434/v1) oder Azure/OpenRouter/Groq."
+
+#: total-seo-demo/src/Admin/Admin.php:553
+msgid "Send the image to the provider so it can describe it"
+msgstr "Das Bild an den Anbieter senden, damit er es beschreiben kann"
+
+#: total-seo-demo/src/Admin/Admin.php:554
+msgid "Gives much better alt text, but the (reduced) image leaves your server. Only used when AI alt text is enabled in the Images tab. Your model must support images."
+msgstr "Liefert deutlich bessere Alternativtexte, aber das (verkleinerte) Bild verlässt deinen Server. Wird nur verwendet, wenn KI-Alternativtext im Tab Bilder aktiviert ist. Dein Modell muss Bilder unterstützen."
+
+#: total-seo-demo/src/Admin/Admin.php:554
+msgid "Output language"
+msgstr "Ausgabesprache"
+
+#: total-seo-demo/src/Admin/Admin.php:556
+msgid "\"auto\" writes in the language of the content. Or type a language, for example Spanish."
+msgstr "\"auto\" schreibt in der Sprache des Inhalts. Oder gib eine Sprache ein, zum Beispiel Spanisch."
+
+#: total-seo-demo/src/Admin/Admin.php:560
+msgid "Test connection"
+msgstr "Verbindung testen"
+
+#: total-seo-demo/src/Admin/Admin.php:567 total-seo-demo/src/Admin/Admin.php:642 total-seo-demo/src/Admin/Admin.php:857 total-seo-demo/src/Admin/Admin.php:885 total-seo-demo/src/Admin/Admin.php:915 total-seo-demo/src/Admin/Admin.php:937 total-seo-demo/src/Admin/Panel.php:198 total-seo-demo/src/Admin/Runner.php:29 total-seo-demo/src/Admin/SettingsIO.php:22 total-seo-demo/src/Modules/Metabox/Suggest.php:16
+msgid "You are not allowed to do this."
+msgstr "Dazu bist du nicht berechtigt."
+
+#: total-seo-demo/src/Admin/Admin.php:574
+msgid "Connection works."
+msgstr "Verbindung funktioniert."
+
+#: total-seo-demo/src/Admin/Admin.php:584
+msgid "On upload"
+msgstr "Beim Hochladen"
+
+#: total-seo-demo/src/Admin/Admin.php:585
+msgid "Fill in the fields below automatically when an image is uploaded"
+msgstr "Die folgenden Felder beim Hochladen eines Bildes automatisch ausfüllen"
+
+#: total-seo-demo/src/Admin/Admin.php:587
+msgid "Write the alt text with AI (falls back to the free text if the AI fails)"
+msgstr "Den Alternativtext mit KI schreiben (greift auf den kostenlosen Text zurück, wenn die KI fehlschlägt)"
+
+#: total-seo-demo/src/Admin/Admin.php:589
+msgid "Text is based on"
+msgstr "Text basiert auf"
+
+#: total-seo-demo/src/Admin/Admin.php:590
+msgid "Post title and file name"
+msgstr "Beitragstitel und Dateiname"
+
+#: total-seo-demo/src/Admin/Admin.php:590
+msgid "Title of the post the image is in"
+msgstr "Titel des Beitrags, in dem das Bild steht"
+
+#: total-seo-demo/src/Admin/Admin.php:590
+msgid "File name"
+msgstr "Dateiname"
+
+#: total-seo-demo/src/Admin/Admin.php:593
+msgid "Generated on your server, with no external service. Camera-style file names (IMG_1234) are ignored."
+msgstr "Wird auf deinem Server erzeugt, ohne externen Dienst. Dateinamen im Kamera-Stil (IMG_1234) werden ignoriert."
+
+#: total-seo-demo/src/Admin/Admin.php:594
+msgid "Fields to fill"
+msgstr "Auszufüllende Felder"
+
+#: total-seo-demo/src/Admin/Admin.php:595
+msgid "Alt text"
+msgstr "Alternativtext"
+
+#: total-seo-demo/src/Admin/Admin.php:595
+msgid "Title"
+msgstr "Titel"
+
+#: total-seo-demo/src/Admin/Admin.php:595
+msgid "Caption"
+msgstr "Beschriftung"
+
+#: total-seo-demo/src/Admin/Admin.php:595
+msgid "Description"
+msgstr "Beschreibung"
+
+#: total-seo-demo/src/Admin/Admin.php:598
+msgid "Only empty fields are filled; what you wrote is never replaced."
+msgstr "Es werden nur leere Felder ausgefüllt; was du geschrieben hast, wird nie ersetzt."
+
+#: total-seo-demo/src/Admin/Admin.php:599
+msgid "Front end"
+msgstr "Frontend"
+
+#: total-seo-demo/src/Admin/Admin.php:600
+msgid "Show a generated alt text for images that have none (nothing is saved)"
+msgstr "Einen erzeugten Alternativtext für Bilder anzeigen, die keinen haben (es wird nichts gespeichert)"
+
+#: total-seo-demo/src/Admin/Admin.php:604
+msgid "Existing images"
+msgstr "Vorhandene Bilder"
+
+#: total-seo-demo/src/Admin/Admin.php:608
+msgid "Fill missing alt texts"
+msgstr "Fehlende Alternativtexte ergänzen"
+
+#: total-seo-demo/src/Admin/Admin.php:613
+msgid "Copies titles, descriptions, focus keywords, social data, canonical and robots settings into Total SEO. Existing Total SEO values are never overwritten and nothing is deleted from the other plugin, so you can run it safely and deactivate the other plugin afterwards."
+msgstr "Kopiert Titel, Beschreibungen, Fokus-Keywords, Social-Daten, Canonical- und Robots-Einstellungen nach Total SEO. Vorhandene Total-SEO-Werte werden nie überschrieben und im anderen Plugin wird nichts gelöscht, sodass du es gefahrlos ausführen und das andere Plugin danach deaktivieren kannst."
+
+#: total-seo-demo/src/Admin/Admin.php:614
+msgid "Posts with data"
+msgstr "Beiträge mit Daten"
+
+#: total-seo-demo/src/Admin/Admin.php:622
+msgid "Variables with no equivalent are removed from imported titles and descriptions."
+msgstr "Variablen ohne Entsprechung werden aus importierten Titeln und Beschreibungen entfernt."
+
+#: total-seo-demo/src/Admin/Admin.php:624
+msgid "Redirects and global settings"
+msgstr "Weiterleitungen und globale Einstellungen"
+
+#: total-seo-demo/src/Admin/Admin.php:624
+msgid "Redirects that already exist here are skipped. Title separator and templates are imported only if you have not changed them in Total SEO. Yoast redirects need Yoast Premium."
+msgstr "Bereits vorhandene Weiterleitungen werden übersprungen. Titeltrenner und Vorlagen werden nur importiert, wenn du sie in Total SEO nicht geändert hast. Yoast-Weiterleitungen erfordern Yoast Premium."
+
+#: total-seo-demo/src/Admin/Admin.php:624
+msgid "Redirects found"
+msgstr "Gefundene Weiterleitungen"
+
+#: total-seo-demo/src/Admin/Admin.php:628
+msgid "Import redirects"
+msgstr "Weiterleitungen importieren"
+
+#: total-seo-demo/src/Admin/Admin.php:628 total-seo-demo/src/Admin/SettingsIO.php:93
+msgid "Import settings"
+msgstr "Einstellungen importieren"
+
+#: total-seo-demo/src/Admin/Admin.php:653
+msgid "%1$d redirects imported, %2$d skipped (already existed or not valid)."
+msgstr "%1$d Weiterleitungen importiert, %2$d übersprungen (bereits vorhanden oder ungültig)."
+
+#: total-seo-demo/src/Admin/Admin.php:668
+msgid "The site is"
+msgstr "Die Website ist"
+
+#: total-seo-demo/src/Admin/Admin.php:669
+msgid "An organization or business"
+msgstr "Eine Organisation oder ein Unternehmen"
+
+#: total-seo-demo/src/Admin/Admin.php:669
+msgid "A person"
+msgstr "Eine Person"
+
+#: total-seo-demo/src/Admin/Admin.php:672
+msgid "Name"
+msgstr "Name"
+
+#: total-seo-demo/src/Admin/Admin.php:674
+msgid "Leave empty to use the site title."
+msgstr "Leer lassen, um den Website-Titel zu verwenden."
+
+#: total-seo-demo/src/Admin/Admin.php:675
+msgid "Logo or photo"
+msgstr "Logo oder Foto"
+
+#: total-seo-demo/src/Admin/Admin.php:678
+msgid "Profiles (sameAs)"
+msgstr "Profile (sameAs)"
+
+#: total-seo-demo/src/Admin/Admin.php:680
+msgid "One URL per line: social networks, Wikipedia, LinkedIn…"
+msgstr "Eine URL pro Zeile: soziale Netzwerke, Wikipedia, LinkedIn…"
+
+#: total-seo-demo/src/Admin/Admin.php:681
+msgid "Site graph"
+msgstr "Website-Graph"
+
+#: total-seo-demo/src/Admin/Admin.php:682
+msgid "Add the site search box (SearchAction)"
+msgstr "Das Suchfeld der Website hinzufügen (SearchAction)"
+
+#: total-seo-demo/src/Admin/Admin.php:683
+msgid "Add breadcrumbs (BreadcrumbList)"
+msgstr "Breadcrumbs hinzufügen (BreadcrumbList)"
+
+#: total-seo-demo/src/Admin/Admin.php:684
+msgid "Default type per content type"
+msgstr "Standardtyp pro Inhaltstyp"
+
+#: total-seo-demo/src/Admin/Admin.php:697
+msgid "None"
+msgstr "Keine"
+
+#: total-seo-demo/src/Admin/Admin.php:700
+msgid "Any schema.org type (BlogPosting, Product, Event, Recipe, Course…). Each page can override it in the Schema tab of its editor panel, where you can add any items and properties."
+msgstr "Beliebiger schema.org-Typ (BlogPosting, Product, Event, Recipe, Course…). Jede Seite kann ihn im Tab Schema ihres Editor-Bereichs überschreiben, wo du beliebige Elemente und Eigenschaften hinzufügen kannst."
+
+#: total-seo-demo/src/Admin/Admin.php:716
+msgid "Virtual file, rebuilt automatically when you publish, edit or delete content."
+msgstr "Virtuelle Datei, die automatisch neu erstellt wird, wenn du Inhalte veröffentlichst, bearbeitest oder löschst."
+
+#: total-seo-demo/src/Admin/Admin.php:719
+msgid "Introduction (optional)"
+msgstr "Einleitung (optional)"
+
+#: total-seo-demo/src/Admin/Admin.php:721
+msgid "Shown after the site description. Explain who you are, what the site offers and who it is for."
+msgstr "Wird nach der Website-Beschreibung angezeigt. Erkläre, wer du bist, was die Website bietet und für wen sie gedacht ist."
+
+#: total-seo-demo/src/Admin/Admin.php:726
+msgid "Leave all unchecked to use pages, posts and products (if available)."
+msgstr "Lass alles deaktiviert, um Seiten, Beiträge und Produkte (falls vorhanden) zu verwenden."
+
+#: total-seo-demo/src/Admin/Admin.php:727
+msgid "Items per section"
+msgstr "Einträge pro Abschnitt"
+
+#: total-seo-demo/src/Admin/Admin.php:729 total-seo-demo/src/Modules/Llms/Llms.php:141
+msgid "Key pages"
+msgstr "Wichtige Seiten"
+
+#: total-seo-demo/src/Admin/Admin.php:730
+msgid "List only the pages marked as key pages"
+msgstr "Nur die als wichtig markierten Seiten auflisten"
+
+#: total-seo-demo/src/Admin/Admin.php:731
+msgid "Mark a page in the Advanced tab of its editor panel (\"Include in llms.txt as a key page\"). Key pages are always listed first."
+msgstr "Markiere eine Seite im Tab Erweitert ihres Editor-Bereichs (\"Als wichtige Seite in llms.txt aufnehmen\"). Wichtige Seiten werden immer zuerst aufgelistet."
+
+#: total-seo-demo/src/Admin/Admin.php:734
+msgid "Preview"
+msgstr "Vorschau"
+
+#: total-seo-demo/src/Admin/Admin.php:737
+msgid "Suggestions to be found by AI assistants"
+msgstr "Tipps, um von KI-Assistenten gefunden zu werden"
+
+#: total-seo-demo/src/Admin/Admin.php:739
+msgid "Write a clear introduction: who you are, what you offer and who it is for."
+msgstr "Schreibe eine klare Einleitung: wer du bist, was du anbietest und für wen es gedacht ist."
+
+#: total-seo-demo/src/Admin/Admin.php:740
+msgid "Mark your most important pages as key pages and keep their meta descriptions short and factual."
+msgstr "Markiere deine wichtigsten Seiten als wichtige Seiten und halte ihre Meta-Beschreibungen kurz und sachlich."
+
+#: total-seo-demo/src/Admin/Admin.php:741
+msgid "Structure content with descriptive headings (H2/H3), ideally phrased as questions, and answer them directly in the first lines."
+msgstr "Strukturiere Inhalte mit aussagekräftigen Überschriften (H2/H3), idealerweise als Fragen formuliert, und beantworte sie direkt in den ersten Zeilen."
+
+#: total-seo-demo/src/Admin/Admin.php:742
+msgid "Show the author and the update date, and add structured data (schema.org)."
+msgstr "Zeige den Autor und das Aktualisierungsdatum an und füge strukturierte Daten (schema.org) hinzu."
+
+#: total-seo-demo/src/Admin/Admin.php:743
+msgid "Do not block the AI crawlers you want to appear in (Sitemap & robots tab). Blocking training crawlers while allowing search crawlers is a common choice."
+msgstr "Blockiere nicht die KI-Crawler, in denen du erscheinen möchtest (Tab Sitemap & robots). Training-Crawler zu blockieren und Such-Crawler zuzulassen, ist eine gängige Wahl."
+
+#: total-seo-demo/src/Admin/Admin.php:744
+msgid "llms.txt is an emerging proposal and no major AI provider has confirmed that it uses it. Treat it as a low-cost extra, not as a ranking factor."
+msgstr "llms.txt ist ein im Entstehen begriffener Vorschlag, und kein großer KI-Anbieter hat bestätigt, dass er ihn nutzt. Betrachte es als kostengünstige Zugabe, nicht als Rankingfaktor."
+
+#: total-seo-demo/src/Admin/Admin.php:756
+msgid "This server does not look like Apache or LiteSpeed (it may be Nginx), so .htaccess rules would have no effect."
+msgstr "Dieser Server sieht nicht nach Apache oder LiteSpeed aus (möglicherweise Nginx), daher hätten .htaccess-Regeln keine Wirkung."
+
+#: total-seo-demo/src/Admin/Admin.php:759
+msgid "Optional rules written to a marked block in .htaccess. Before each change a backup is created and the site is checked: if it returns a server error, the previous file is restored automatically. Keep FTP or hosting file access at hand just in case."
+msgstr "Optionale Regeln, die in einen markierten Block in der .htaccess geschrieben werden. Vor jeder Änderung wird ein Backup erstellt und die Website geprüft: Gibt sie einen Serverfehler zurück, wird die vorherige Datei automatisch wiederhergestellt. Halte FTP- oder Hosting-Dateizugriff für alle Fälle bereit."
+
+#: total-seo-demo/src/Admin/Admin.php:771
+msgid "Apply to .htaccess"
+msgstr "In .htaccess anwenden"
+
+#: total-seo-demo/src/Admin/Admin.php:773
+msgid "Remove Total SEO rules"
+msgstr "Total-SEO-Regeln entfernen"
+
+#: total-seo-demo/src/Admin/Admin.php:778
+msgid "Current block"
+msgstr "Aktueller Block"
+
+#: total-seo-demo/src/Admin/Admin.php:784
+msgid "Getting started"
+msgstr "Erste Schritte"
+
+#: total-seo-demo/src/Admin/Admin.php:784
+msgid "Open any post or page: the Total SEO panel below the editor has the focus keyword, SEO title, meta description, social data and advanced options. Leave title and description empty to use the automatic defaults defined in the General tab."
+msgstr "Öffne einen beliebigen Beitrag oder eine Seite: Das Total-SEO-Panel unterhalb des Editors enthält Fokus-Keyword, SEO-Titel, Meta-Beschreibung, Social-Daten und erweiterte Optionen. Lass Titel und Beschreibung leer, um die automatischen Standardwerte aus dem Tab Allgemein zu verwenden."
+
+#: total-seo-demo/src/Admin/Admin.php:785
+msgid "Sitemap and robots.txt"
+msgstr "Sitemap und robots.txt"
+
+#: total-seo-demo/src/Admin/Admin.php:785
+msgid "Both files are virtual: nothing is written to disk and they update by themselves when content changes. If you have a physical robots.txt in your site root, delete it so the generated one is used."
+msgstr "Beide Dateien sind virtuell: Es wird nichts auf die Festplatte geschrieben, und sie aktualisieren sich von selbst, wenn sich Inhalte ändern. Wenn du eine physische robots.txt im Stammverzeichnis deiner Website hast, lösche sie, damit die erzeugte verwendet wird."
+
+#: total-seo-demo/src/Admin/Admin.php:786
+msgid "Add 301 redirects manually or from the 404 log. Changing the URL of published content creates the redirect for you. Regular expressions are supported."
+msgstr "Füge 301-Weiterleitungen manuell oder aus dem 404-Protokoll hinzu. Wenn sich die URL veröffentlichter Inhalte ändert, wird die Weiterleitung für dich erstellt. Reguläre Ausdrücke werden unterstützt."
+
+#: total-seo-demo/src/Admin/Admin.php:787
+msgid "Google: get the PageSpeed Insights API key"
+msgstr "Google: den PageSpeed-Insights-API-Schlüssel erhalten"
+
+#: total-seo-demo/src/Admin/Admin.php:788
+msgid "Go to console.cloud.google.com and sign in with a Google account."
+msgstr "Gehe zu console.cloud.google.com und melde dich mit einem Google-Konto an."
+
+#: total-seo-demo/src/Admin/Admin.php:789
+msgid "Create a project (top bar, project selector, New project) or pick an existing one."
+msgstr "Erstelle ein Projekt (obere Leiste, Projektauswahl, Neues Projekt) oder wähle ein vorhandenes aus."
+
+#: total-seo-demo/src/Admin/Admin.php:790
+msgid "Open APIs and services, then Library, search for PageSpeed Insights API and click Enable."
+msgstr "Öffne APIs und Dienste, dann Bibliothek, suche nach PageSpeed Insights API und klicke auf Aktivieren."
+
+#: total-seo-demo/src/Admin/Admin.php:791
+msgid "Open APIs and services, then Credentials, click Create credentials and choose API key."
+msgstr "Öffne APIs und Dienste, dann Anmeldedaten, klicke auf Anmeldedaten erstellen und wähle API-Schlüssel."
+
+#: total-seo-demo/src/Admin/Admin.php:792
+msgid "Copy the key. Optionally click Restrict key and limit it to the PageSpeed Insights API."
+msgstr "Kopiere den Schlüssel. Klicke optional auf Schlüssel einschränken und beschränke ihn auf die PageSpeed Insights API."
+
+#: total-seo-demo/src/Admin/Admin.php:793
+msgid "Paste it in the Google tab. The key is free; without it Google allows very few requests per day."
+msgstr "Füge ihn im Tab Google ein. Der Schlüssel ist kostenlos; ohne ihn erlaubt Google nur sehr wenige Anfragen pro Tag."
+
+#: total-seo-demo/src/Admin/Admin.php:795
+msgid "Google: connect Search Console and Analytics 4"
+msgstr "Google: Search Console und Analytics 4 verbinden"
+
+#: total-seo-demo/src/Admin/Admin.php:796
+msgid "In the same Google Cloud project, open APIs and services, then Library, and enable Google Search Console API and Google Analytics Data API."
+msgstr "Öffne im selben Google-Cloud-Projekt APIs und Dienste, dann Bibliothek, und aktiviere die Google Search Console API und die Google Analytics Data API."
+
+#: total-seo-demo/src/Admin/Admin.php:797
+msgid "Open IAM and administration, then Service accounts, and click Create service account. Give it any name and finish without assigning roles."
+msgstr "Öffne IAM und Verwaltung, dann Dienstkonten, und klicke auf Dienstkonto erstellen. Gib ihm einen beliebigen Namen und schließe ab, ohne Rollen zuzuweisen."
+
+#: total-seo-demo/src/Admin/Admin.php:798
+msgid "Open the new account, go to the Keys tab, click Add key, Create new key, choose JSON and download the file. Keep it private."
+msgstr "Öffne das neue Konto, gehe zum Tab Schlüssel, klicke auf Schlüssel hinzufügen, Neuen Schlüssel erstellen, wähle JSON und lade die Datei herunter. Halte sie privat."
+
+#: total-seo-demo/src/Admin/Admin.php:799
+msgid "Copy the e-mail address of the service account (it ends in iam.gserviceaccount.com)."
+msgstr "Kopiere die E-Mail-Adresse des Dienstkontos (sie endet auf iam.gserviceaccount.com)."
+
+#: total-seo-demo/src/Admin/Admin.php:800
+msgid "In Search Console, open Settings, Users and permissions, Add user: paste that e-mail with the Restricted (read) permission."
+msgstr "Öffne in der Search Console Einstellungen, Nutzer und Berechtigungen, Nutzer hinzufügen: Füge diese E-Mail-Adresse mit der Berechtigung Eingeschränkt (Lesen) ein."
+
+#: total-seo-demo/src/Admin/Admin.php:801
+msgid "In Google Analytics, open Admin, Property access management, Add user: paste that e-mail with the Viewer role."
+msgstr "Öffne in Google Analytics Verwaltung, Zugriffsverwaltung für Property, Nutzer hinzufügen: Füge diese E-Mail-Adresse mit der Rolle Betrachter ein."
+
+#: total-seo-demo/src/Admin/Admin.php:802
+msgid "In the Google tab, paste the whole content of the JSON file, the Search Console property (for example sc-domain:example.com) and the GA4 property ID (Admin, Property details)."
+msgstr "Füge im Tab Google den gesamten Inhalt der JSON-Datei, die Search-Console-Property (zum Beispiel sc-domain:example.com) und die GA4-Property-ID (Verwaltung, Property-Details) ein."
+
+#: total-seo-demo/src/Admin/Admin.php:803
+msgid "Save and press the buttons to load the reports. If Google answers with permission denied, check that the e-mail was added in both places and the APIs are enabled."
+msgstr "Speichere und klicke auf die Buttons, um die Berichte zu laden. Wenn Google mit Zugriff verweigert antwortet, prüfe, ob die E-Mail-Adresse an beiden Stellen hinzugefügt und die APIs aktiviert wurden."
+
+#: total-seo-demo/src/Admin/Admin.php:805
+msgid "Google Ads and AdSense"
+msgstr "Google Ads und AdSense"
+
+#: total-seo-demo/src/Admin/Admin.php:806
+msgid "Tracking: in the Tools tab paste your Google Ads conversion ID (it looks like AW-1234567890, found in Google Ads under Goals, Conversions, Tag setup) and, for AdSense, your publisher ID (ca-pub-…, found in AdSense under Account, Account information). Both load only after the visitor accepts marketing cookies when the cookie banner is on."
+msgstr "Tracking: Trage im Tab Werkzeuge deine Google-Ads-Conversion-ID ein (Format AW-1234567890, zu finden in Google Ads unter Ziele, Conversions, Tag-Einrichtung) und für AdSense deine Publisher-ID (ca-pub-…, in AdSense unter Konto, Kontoinformationen). Bei aktivem Cookie-Banner werden beide erst geladen, nachdem der Besucher Marketing-Cookies akzeptiert hat."
+
+#: total-seo-demo/src/Admin/Admin.php:807
+msgid "Conversion events (a purchase, a form) are best created inside Google Ads or Tag Manager; use Tag Manager if you need several of them."
+msgstr "Conversion-Ereignisse (ein Kauf, ein Formular) legst du am besten direkt in Google Ads oder im Tag Manager an; nutze den Tag Manager, wenn du mehrere brauchst."
+
+#: total-seo-demo/src/Admin/Admin.php:808
+msgid "ads.txt: with an AdSense ID, /ads.txt is served for you. Then, in AdSense, open Sites and check that the ads.txt status is Authorized."
+msgstr "ads.txt: Mit einer AdSense-ID wird /ads.txt automatisch ausgeliefert. Öffne danach in AdSense den Bereich Websites und prüfe, ob der ads.txt-Status Autorisiert lautet."
+
+#: total-seo-demo/src/Admin/Admin.php:809
+msgid "Reports: Total SEO does not read Ads or AdSense numbers. Google only gives that data through its Ads API (it needs an approved developer token) and an interactive Google sign-in, which would mean running extra code and storing extra tokens. Look at the numbers in Google Ads and AdSense."
+msgstr "Berichte: Total SEO liest keine Zahlen aus Ads oder AdSense. Google stellt diese Daten nur über die Ads-API (mit genehmigtem Entwickler-Token) und eine interaktive Google-Anmeldung bereit, was zusätzlichen Code und zusätzlich gespeicherte Tokens bedeuten würde. Sieh dir die Zahlen direkt in Google Ads und AdSense an."
+
+#: total-seo-demo/src/Admin/Admin.php:811
+msgid "Meta Ads (Facebook and Instagram) and the Pixel"
+msgstr "Meta Ads (Facebook und Instagram) und der Pixel"
+
+#: total-seo-demo/src/Admin/Admin.php:812
+msgid "Meta Ads use the same Pixel as Facebook and Instagram: nothing else has to be installed on the site."
+msgstr "Meta Ads nutzen denselben Pixel wie Facebook und Instagram: Auf der Website muss nichts weiter installiert werden."
+
+#: total-seo-demo/src/Admin/Admin.php:813
+msgid "In Meta Events Manager, create or open your Pixel and copy its ID (digits only). Paste it in the Tools tab as Facebook Pixel ID."
+msgstr "Erstelle oder öffne deinen Pixel im Meta Events Manager und kopiere seine ID (nur Ziffern). Füge sie im Tab „Werkzeuge“ als Facebook-Pixel-ID ein."
+
+#: total-seo-demo/src/Admin/Admin.php:814
+msgid "With WooCommerce, keep \"Shop events\" on: the Pixel then also reports ViewContent, AddToCart, InitiateCheckout and Purchase, which Meta needs to optimise your ads."
+msgstr "Lass bei WooCommerce „Shop-Ereignisse“ eingeschaltet: Der Pixel meldet dann auch ViewContent, AddToCart, InitiateCheckout und Purchase, die Meta zur Optimierung deiner Anzeigen braucht."
+
+#: total-seo-demo/src/Admin/Admin.php:815
+msgid "To sell from Facebook and Instagram shops, turn on the Product feed module and add its address as a data source in Meta Commerce Manager."
+msgstr "Um über Facebook- und Instagram-Shops zu verkaufen, schalte das Modul „Produkt-Feed“ ein und füge dessen Adresse im Meta Commerce Manager als Datenquelle hinzu."
+
+#: total-seo-demo/src/Admin/Admin.php:816
+msgid "The server-side Conversions API is not included. The Pixel alone works, but browsers that block it will not be counted."
+msgstr "Die serverseitige Conversions API ist nicht enthalten. Der Pixel allein funktioniert, aber Browser, die ihn blockieren, werden nicht erfasst."
+
+#: total-seo-demo/src/Admin/Admin.php:818
+msgid "Varnish, Cloudflare and other edge caches"
+msgstr "Varnish, Cloudflare und andere Edge-Caches"
+
+#: total-seo-demo/src/Admin/Admin.php:819
+msgid "In the CDN tab, turn on \"Send cache headers\": public pages tell the edge to keep them, and the cart, checkout, account and logged-in visitors are never cached."
+msgstr "Schalte im Tab „CDN“ die Option „Cache-Header senden“ ein: Öffentliche Seiten weisen den Edge an, sie zu speichern, und Warenkorb, Kasse, Konto sowie angemeldete Besucher werden nie gecacht."
+
+#: total-seo-demo/src/Admin/Admin.php:820
+msgid "Varnish: write its address in the CDN tab and allow PURGE requests from this server in your VCL. Every purge of the page cache is then forwarded to it."
+msgstr "Varnish: Trage seine Adresse im Tab „CDN“ ein und erlaube in deiner VCL PURGE-Anfragen von diesem Server. Jedes Leeren des Seiten-Caches wird dann an Varnish weitergeleitet."
+
+#: total-seo-demo/src/Admin/Admin.php:821
+msgid "Cloudflare: enter the zone ID and an API token with the Cache Purge permission. Also create a Cache Rule that makes HTML \"Eligible for cache\" and respects the origin headers, because Cloudflare does not cache HTML by default."
+msgstr "Cloudflare: Gib die Zonen-ID und ein API-Token mit der Berechtigung „Cache Purge“ ein. Erstelle außerdem eine Cache Rule, die HTML auf „Eligible for cache“ setzt und die Origin-Header beachtet, denn Cloudflare cacht HTML standardmäßig nicht."
+
+#: total-seo-demo/src/Admin/Admin.php:822
+msgid "Check the headers with your browser: a cached page answers with Age or CF-Cache-Status: HIT."
+msgstr "Prüfe die Header in deinem Browser: Eine gecachte Seite antwortet mit Age oder CF-Cache-Status: HIT."
+
+#: total-seo-demo/src/Admin/Admin.php:824
+msgid "Page builders"
+msgstr "Page Builder"
+
+#: total-seo-demo/src/Admin/Admin.php:824
+msgid "Total SEO works with the block editor, Elementor, Divi, WPBakery, Beaver Builder, Bricks, Oxygen, Breakdance, Avada and any builder that renders through WordPress. Its SEO panel stays on the normal edit screen of each post (not inside the builder). Titles, descriptions, the AI autopilot, the audit and the broken link scan read the text from builder data too. Optimizations, cookie scripts and the page cache stay out of the way while a builder is open or previewing. If a builder page shows a visual problem, exclude it from Speed with the tseo_speed_skip filter."
+msgstr "Total SEO funktioniert mit dem Block-Editor, Elementor, Divi, WPBakery, Beaver Builder, Bricks, Oxygen, Breakdance, Avada und jedem Builder, der über WordPress ausgibt. Das SEO-Panel bleibt auf dem normalen Bearbeitungsbildschirm jedes Beitrags (nicht im Builder). Titel, Beschreibungen, der KI-Autopilot, das Audit und die Prüfung auf defekte Links lesen auch den Text aus den Builder-Daten. Optimierungen, Cookie-Skripte und der Seiten-Cache halten sich heraus, solange ein Builder geöffnet ist oder in der Vorschau läuft. Zeigt eine Builder-Seite ein optisches Problem, schließe sie mit dem Filter tseo_speed_skip von Geschwindigkeit aus."
+
+#: total-seo-demo/src/Admin/AuditPage.php:13
+msgid "Checks every published page against common SEO problems. It reads your database only and runs only when you press the button."
+msgstr "Prüft alle veröffentlichten Seiten auf häufige SEO-Probleme. Es liest nur deine Datenbank und läuft nur, wenn du auf den Button klickst."
+
+#: total-seo-demo/src/Admin/AuditPage.php:14
+msgid "Run the audit again"
+msgstr "Audit erneut ausführen"
+
+#: total-seo-demo/src/Admin/AuditPage.php:14
+msgid "Run the audit"
+msgstr "Audit ausführen"
+
+#: total-seo-demo/src/Admin/AuditPage.php:21
+msgid "%1$d pages checked on %2$s"
+msgstr "%1$d Seiten geprüft am %2$s"
+
+#: total-seo-demo/src/Admin/AuditPage.php:23
+msgid "Site"
+msgstr "Website"
+
+#: total-seo-demo/src/Admin/AuditPage.php:27 total-seo-demo/src/Modules/Audit/Checklist.php:28
+msgid "Content"
+msgstr "Inhalt"
+
+#: total-seo-demo/src/Admin/AuditPage.php:30
+msgid "No problems found."
+msgstr "Keine Probleme gefunden."
+
+#: total-seo-demo/src/Admin/AuditPage.php:45
+msgid "…and %d more"
+msgstr "…und %d weitere"
+
+#: total-seo-demo/src/Admin/ChecklistPage.php:68
+msgid "A quick review of the SEO basics of your site and of what Total SEO can do for it. Green items are done; for the rest, you get the reason and the way to fix it."
+msgstr "Ein kurzer Überblick über die SEO-Grundlagen deiner Website und darüber, was Total SEO für sie tun kann. Grüne Punkte sind erledigt; zu den übrigen bekommst du den Grund und den Weg zur Lösung."
+
+#: total-seo-demo/src/Admin/ChecklistPage.php:69
+msgid "of the required items are done"
+msgstr "der erforderlichen Punkte sind erledigt"
+
+#: total-seo-demo/src/Admin/ChecklistPage.php:83
+msgid "optional"
+msgstr "optional"
+
+#: total-seo-demo/src/Admin/ChecklistPage.php:83
+msgid "Go there"
+msgstr "Hingehen"
+
+#: total-seo-demo/src/Admin/Panel.php:20
+msgid "Content tools"
+msgstr "Inhaltswerkzeuge"
+
+#: total-seo-demo/src/Admin/Panel.php:53
+msgid "Where to use it"
+msgstr "Wo es verwendet wird"
+
+#: total-seo-demo/src/Admin/Panel.php:55
+msgid "Content types that get the automatic extras"
+msgstr "Inhaltstypen, die die automatischen Extras erhalten"
+
+#: total-seo-demo/src/Admin/Panel.php:59 total-seo-demo/src/Admin/Panel.php:62
+msgid "Table of contents"
+msgstr "Inhaltsverzeichnis"
+
+#: total-seo-demo/src/Admin/Panel.php:60
+msgid "Built from the headings of the post. Use [tseo_toc] to place it yourself."
+msgstr "Wird aus den Überschriften des Beitrags erstellt. Mit [tseo_toc] platzierst du es selbst."
+
+#: total-seo-demo/src/Admin/Panel.php:63
+msgid "Insert it automatically before the first heading"
+msgstr "Automatisch vor der ersten Überschrift einfügen"
+
+#: total-seo-demo/src/Admin/Panel.php:64
+msgid "Minimum headings to show it"
+msgstr "Mindestanzahl an Überschriften für die Anzeige"
+
+#: total-seo-demo/src/Admin/Panel.php:65
+msgid "Headings included"
+msgstr "Enthaltene Überschriften"
+
+#: total-seo-demo/src/Admin/Panel.php:66 total-seo-demo/src/Admin/Panel.php:76
+msgid "Title (empty = automatic, translated)"
+msgstr "Titel (leer = automatisch, übersetzt)"
+
+#: total-seo-demo/src/Admin/Panel.php:70
+msgid "Related posts"
+msgstr "Ähnliche Beiträge"
+
+#: total-seo-demo/src/Admin/Panel.php:71
+msgid "Use [tseo_related] to place it yourself."
+msgstr "Mit [tseo_related] platzierst du sie selbst."
+
+#: total-seo-demo/src/Admin/Panel.php:73
+msgid "Show related posts after the content"
+msgstr "Ähnliche Beiträge nach dem Inhalt anzeigen"
+
+#: total-seo-demo/src/Admin/Panel.php:74
+msgid "How many"
+msgstr "Wie viele"
+
+#: total-seo-demo/src/Admin/Panel.php:75
+msgid "Related by"
+msgstr "Ähnlich nach"
+
+#: total-seo-demo/src/Admin/Panel.php:75
+msgid "Categories and tags"
+msgstr "Kategorien und Schlagwörter"
+
+#: total-seo-demo/src/Admin/Panel.php:75
+msgid "Categories"
+msgstr "Kategorien"
+
+#: total-seo-demo/src/Admin/Panel.php:75
+msgid "Tags"
+msgstr "Schlagwörter"
+
+#: total-seo-demo/src/Admin/Panel.php:80
+msgid "Share buttons"
+msgstr "Teilen-Buttons"
+
+#: total-seo-demo/src/Admin/Panel.php:81
+msgid "Plain links: no scripts, no trackers. Use [tseo_share] to place them yourself."
+msgstr "Einfache Links: keine Skripte, keine Tracker. Mit [tseo_share] platzierst du sie selbst."
+
+#: total-seo-demo/src/Admin/Panel.php:83
+msgid "Show share buttons"
+msgstr "Teilen-Buttons anzeigen"
+
+#: total-seo-demo/src/Admin/Panel.php:84
+msgid "Position"
+msgstr "Position"
+
+#: total-seo-demo/src/Admin/Panel.php:84
+msgid "After the content"
+msgstr "Nach dem Inhalt"
+
+#: total-seo-demo/src/Admin/Panel.php:84
+msgid "Before the content"
+msgstr "Vor dem Inhalt"
+
+#: total-seo-demo/src/Admin/Panel.php:84
+msgid "Both"
+msgstr "Beides"
+
+#: total-seo-demo/src/Admin/Panel.php:85
+msgid "Networks"
+msgstr "Netzwerke"
+
+#: total-seo-demo/src/Admin/Panel.php:85
+msgid "E-mail"
+msgstr "E-Mail"
+
+#: total-seo-demo/src/Admin/Panel.php:85 total-seo-demo/src/Modules/Metabox/Metabox.php:86
+msgid "Copy link"
+msgstr "Link kopieren"
+
+#: total-seo-demo/src/Admin/Panel.php:89
+msgid "Reading time and FAQ"
+msgstr "Lesezeit und FAQ"
+
+#: total-seo-demo/src/Admin/Panel.php:90
+msgid "Reading time: [tseo_reading_time]. FAQ with structured data: [tseo_faq][tseo_q q=\"Question\"]Answer[/tseo_q][/tseo_faq]."
+msgstr "Lesezeit: [tseo_reading_time]. FAQ mit strukturierten Daten: [tseo_faq][tseo_q q=\"Frage\"]Antwort[/tseo_q][/tseo_faq]."
+
+#: total-seo-demo/src/Admin/Panel.php:92
+msgid "Reading time"
+msgstr "Lesezeit"
+
+#: total-seo-demo/src/Admin/Panel.php:93
+msgid "Show it automatically before the content"
+msgstr "Automatisch vor dem Inhalt anzeigen"
+
+#: total-seo-demo/src/Admin/Panel.php:94
+msgid "Words per minute"
+msgstr "Wörter pro Minute"
+
+#: total-seo-demo/src/Admin/Panel.php:204 total-seo-demo/src/Admin/Runner.php:61 total-seo-demo/src/Admin/Runner.php:79
+msgid "Unknown request."
+msgstr "Unbekannte Anfrage."
+
+#: total-seo-demo/src/Admin/Runner.php:57
+#, php-format
+msgid "Written: %s (see Posts)."
+msgstr "Geschrieben: %s (siehe Beiträge)."
+
+#: total-seo-demo/src/Admin/SettingsIO.php:83
+msgid "Settings imported."
+msgstr "Einstellungen importiert."
+
+#: total-seo-demo/src/Admin/SettingsIO.php:83
+msgid "That file is not a Total SEO settings export."
+msgstr "Diese Datei ist kein Total-SEO-Einstellungsexport."
+
+#: total-seo-demo/src/Admin/SettingsIO.php:89
+msgid "Export and import Total SEO settings"
+msgstr "Total-SEO-Einstellungen exportieren und importieren"
+
+#: total-seo-demo/src/Admin/SettingsIO.php:89
+msgid "Move your configuration to another site. Passwords and API keys are never exported. Redirects, snippets and per-page SEO data are not part of this file."
+msgstr "Übertrage deine Konfiguration auf eine andere Website. Passwörter und API-Schlüssel werden nie exportiert. Weiterleitungen, Code-Snippets und SEO-Daten einzelner Seiten sind nicht Teil dieser Datei."
+
+#: total-seo-demo/src/Admin/SettingsIO.php:90
+msgid "Download settings"
+msgstr "Einstellungen herunterladen"
+
+#: total-seo-demo/src/Demo.php:79
+msgid "Get the full version"
+msgstr "Vollversion erhalten"
+
+#: total-seo-demo/src/Demo.php:81
+msgid "Demo expired: Total SEO is switched off on this site."
+msgstr "Demo abgelaufen: Total SEO ist auf dieser Website abgeschaltet."
+
+#: total-seo-demo/src/Modules/AI/Client.php:94
+msgid "Choose an AI provider first."
+msgstr "Wähle zuerst einen KI-Anbieter."
+
+#: total-seo-demo/src/Modules/AI/Client.php:99
+msgid "Enter a model name."
+msgstr "Gib einen Modellnamen ein."
+
+#: total-seo-demo/src/Modules/AI/Client.php:102
+msgid "Save an API key first."
+msgstr "Speichere zuerst einen API-Schlüssel."
+
+#: total-seo-demo/src/Modules/AI/Client.php:126
+msgid "Enter a valid endpoint URL."
+msgstr "Gib eine gültige Endpoint-URL ein."
+
+#: total-seo-demo/src/Modules/AI/Client.php:149
+msgid "The provider returned an error (%1$d): %2$s"
+msgstr "Der Anbieter hat einen Fehler zurückgegeben (%1$d): %2$s"
+
+#: total-seo-demo/src/Modules/AI/Client.php:160
+msgid "The provider returned an empty answer."
+msgstr "Der Anbieter hat eine leere Antwort zurückgegeben."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:39
+msgid "No meta description and no excerpt or text to build one from"
+msgstr "Keine Meta-Beschreibung und kein Auszug oder Text, aus dem eine erstellt werden könnte"
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:40
+msgid "Orphan content: no other page links to it"
+msgstr "Verwaister Inhalt: keine andere Seite verlinkt darauf"
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:41
+msgid "Same title as other content"
+msgstr "Gleicher Titel wie anderer Inhalt"
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:42
+msgid "Thin content (under 300 words)"
+msgstr "Dünner Inhalt (unter 300 Wörter)"
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:43
+msgid "Images without alt text"
+msgstr "Bilder ohne Alternativtext"
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:44
+msgid "No internal links"
+msgstr "Keine internen Links"
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:45
+msgid "Custom SEO title shorter than 30 or longer than 60 characters"
+msgstr "Eigener SEO-Titel kürzer als 30 oder länger als 60 Zeichen"
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:46
+msgid "Custom meta description shorter than 120 or longer than 160 characters"
+msgstr "Eigene Meta-Beschreibung kürzer als 120 oder länger als 160 Zeichen"
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:47
+msgid "Heading 1 inside the text (the title is already the H1)"
+msgstr "Überschrift 1 im Text (der Titel ist bereits die H1)"
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:48
+msgid "URL slug longer than 75 characters"
+msgstr "URL-Slug länger als 75 Zeichen"
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:49
+msgid "No focus keyword set (information only)"
+msgstr "Kein Fokus-Keyword gesetzt (nur zur Information)"
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:209
+msgid "Search engines are allowed to index the site."
+msgstr "Suchmaschinen dürfen die Website indexieren."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:209
+msgid "The site asks search engines not to index it (Settings → Reading). Nothing will rank until you change that."
+msgstr "Die Website bittet Suchmaschinen, sie nicht zu indexieren (Einstellungen → Lesen). Nichts wird ranken, bis du das änderst."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:210
+msgid "The site uses HTTPS."
+msgstr "Die Website verwendet HTTPS."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:210
+msgid "The site address does not use HTTPS."
+msgstr "Die Website-Adresse verwendet kein HTTPS."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:211
+msgid "Readable permalinks are on."
+msgstr "Lesbare Permalinks sind aktiv."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:211
+msgid "Permalinks are plain (?p=123). Use a readable structure in Settings → Permalinks."
+msgstr "Die Permalinks sind einfach (?p=123). Verwende eine lesbare Struktur unter Einstellungen → Permalinks."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:212
+msgid "The XML sitemap is on."
+msgstr "Die XML-Sitemap ist aktiv."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:212
+msgid "The XML sitemap module is off."
+msgstr "Das XML-Sitemap-Modul ist ausgeschaltet."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:213
+msgid "Meta tags are managed by Total SEO."
+msgstr "Die Meta-Tags werden von Total SEO verwaltet."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:213
+msgid "The meta tags module is off."
+msgstr "Das Meta-Tags-Modul ist ausgeschaltet."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:214
+msgid "Structured data is on."
+msgstr "Strukturierte Daten sind aktiv."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:214
+msgid "The structured data module is off."
+msgstr "Das Modul für strukturierte Daten ist ausgeschaltet."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:215
+msgid "A default social image is set."
+msgstr "Ein Standard-Social-Bild ist festgelegt."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:215
+msgid "No default social image: shared pages without a featured image will have no preview."
+msgstr "Kein Standard-Social-Bild: Geteilte Seiten ohne Beitragsbild haben keine Vorschau."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:217
+msgid "The site has a tagline."
+msgstr "Die Website hat einen Untertitel."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:217
+msgid "The tagline is empty or the WordPress default."
+msgstr "Der Untertitel ist leer oder der WordPress-Standard."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:24
+msgid "Basics"
+msgstr "Grundlagen"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:25
+msgid "Titles and descriptions"
+msgstr "Titel und Beschreibungen"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:26
+msgid "Indexing"
+msgstr "Indexierung"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:27
+msgid "Structured data and social"
+msgstr "Strukturierte Daten und Social Media"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:29
+msgid "Speed and technical"
+msgstr "Geschwindigkeit und Technik"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:30
+msgid "Google and measurement"
+msgstr "Google und Messung"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:31
+msgid "Online shop"
+msgstr "Onlineshop"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:34
+msgid "Search engines are allowed to index the site"
+msgstr "Suchmaschinen dürfen die Website indexieren"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:34
+msgid "In Settings, Reading, untick \"Discourage search engines from indexing this site\". Nothing else matters while it is ticked."
+msgstr "Entferne unter Einstellungen, Lesen, das Häkchen bei „Suchmaschinen davon abhalten, diese Website zu indexieren“. Solange es gesetzt ist, spielt nichts anderes eine Rolle."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:35
+msgid "The site uses HTTPS"
+msgstr "Die Website verwendet HTTPS"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:35
+msgid "Install an SSL certificate (most hosts give one free), then set both addresses in Settings, General to https://. Google prefers secure pages."
+msgstr "Installiere ein SSL-Zertifikat (die meisten Hoster bieten eines kostenlos an) und setze dann beide Adressen unter Einstellungen, Allgemein, auf https://. Google bevorzugt sichere Seiten."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:36
+msgid "Readable permalinks (not ?p=123)"
+msgstr "Lesbare Permalinks (nicht ?p=123)"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:36
+msgid "In Settings, Permalinks, choose \"Post name\". Addresses with words rank and get clicked better. If you change it on a live site, keep the redirects module on."
+msgstr "Wähle unter Einstellungen, Permalinks, „Beitragsname“. Adressen mit Wörtern ranken und werden besser angeklickt. Wenn du das auf einer Live-Website änderst, lass das Weiterleitungs-Modul eingeschaltet."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:37
+msgid "The site has its own tagline"
+msgstr "Die Website hat einen eigenen Untertitel"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:37
+msgid "In Settings, General, write a short tagline that says what the site is about. It is used in the home page title."
+msgstr "Schreibe unter Einstellungen, Allgemein, einen kurzen Untertitel, der sagt, worum es auf der Website geht. Er wird im Titel der Startseite verwendet."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:39
+msgid "Only one SEO plugin is active"
+msgstr "Nur ein SEO-Plugin ist aktiv"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:39
+#, php-format
+msgid "Another SEO plugin is active (%s)"
+msgstr "Ein anderes SEO-Plugin ist aktiv (%s)"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:39
+msgid "Two SEO plugins print duplicated titles and tags. Use the Import tab to bring over your data, then deactivate the other plugin."
+msgstr "Zwei SEO-Plugins geben doppelte Titel und Tags aus. Übernimm deine Daten über den Tab „Import“ und deaktiviere dann das andere Plugin."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:42
+msgid "Meta tags module is on"
+msgstr "Das Modul „Meta-Tags“ ist eingeschaltet"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:42
+msgid "Turn on the Meta tags module in General: it prints the title, description, canonical and robots tags."
+msgstr "Schalte unter „Allgemein“ das Modul „Meta-Tags“ ein: Es gibt die Tags für Titel, Beschreibung, Canonical und Robots aus."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:43
+msgid "The title template contains the page title"
+msgstr "Die Titelvorlage enthält den Seitentitel"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:43
+#, php-format
+msgid "In General, use a title template such as \"%%title%% %%sep%% %%sitename%%\" so each page has a different title."
+msgstr "Verwende unter „Allgemein“ eine Titelvorlage wie „%%title%% %%sep%% %%sitename%%“, damit jede Seite einen eigenen Titel hat."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:44
+msgid "The home page has its own title"
+msgstr "Die Startseite hat einen eigenen Titel"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:44
+msgid "In General, write the home page title: your brand plus the main thing you offer, up to about 60 characters."
+msgstr "Schreibe unter „Allgemein“ den Titel der Startseite: deine Marke plus das Wichtigste, was du anbietest, bis zu etwa 60 Zeichen."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:45
+msgid "A default meta description is built when you do not write one"
+msgstr "Eine Standard-Meta-Beschreibung wird erstellt, wenn du keine schreibst"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:45
+msgid "In General, set the description template (the default %%excerpt%% works). Better still: write a unique description for your main pages in the panel under the editor."
+msgstr "Lege unter „Allgemein“ die Beschreibungsvorlage fest (der Standard %%excerpt%% funktioniert). Noch besser: Schreibe für deine wichtigsten Seiten eine einzigartige Beschreibung im Bereich unter dem Editor."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:48
+msgid "Every page has a meta description or text to build one"
+msgstr "Jede Seite hat eine Meta-Beschreibung oder Text, aus dem sich eine erstellen lässt"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:48
+msgid "Open the Audit tab to see which pages, or use the AI autopilot to write them all in one go."
+msgstr "Öffne den Tab „Audit“, um zu sehen, welche Seiten es betrifft, oder nutze den KI-Autopiloten, um alle auf einmal zu schreiben."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:50
+msgid "No duplicated titles"
+msgstr "Keine doppelten Titel"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:50
+msgid "Give each page its own title in the panel under the editor. Search engines struggle to choose between identical titles."
+msgstr "Gib jeder Seite im Bereich unter dem Editor einen eigenen Titel. Suchmaschinen tun sich schwer, zwischen identischen Titeln zu wählen."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:54
+msgid "XML sitemap is generated and up to date"
+msgstr "Die XML-Sitemap wird erzeugt und ist aktuell"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:54
+msgid "A physical sitemap.xml file exists and hides the generated one. Delete it from your site root."
+msgstr "Eine physische Datei sitemap.xml existiert und verdeckt die erzeugte. Lösche sie aus dem Stammverzeichnis deiner Website."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:54
+msgid "Turn on the Sitemap module, then submit /sitemap.xml in Google Search Console."
+msgstr "Schalte das Modul „Sitemap“ ein und reiche dann /sitemap.xml in der Google Search Console ein."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:55
+msgid "robots.txt is generated and points to the sitemap"
+msgstr "Die robots.txt wird erzeugt und verweist auf die Sitemap"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:55
+msgid "A physical robots.txt file exists and hides the generated one. Delete it from your site root."
+msgstr "Eine physische Datei robots.txt existiert und verdeckt die erzeugte. Lösche sie aus dem Stammverzeichnis deiner Website."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:55
+msgid "Turn on the Robots module so robots.txt includes the sitemap address and your rules."
+msgstr "Schalte das Modul „Robots“ ein, damit die robots.txt die Sitemap-Adresse und deine Regeln enthält."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:56
+msgid "Redirects and the 404 log are on"
+msgstr "Weiterleitungen und das 404-Protokoll sind eingeschaltet"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:56
+msgid "Turn on the Redirects module: it creates a 301 when you change an address and shows which broken addresses visitors ask for."
+msgstr "Schalte das Modul „Weiterleitungen“ ein: Es erstellt eine 301-Weiterleitung, wenn du eine Adresse änderst, und zeigt, welche defekten Adressen Besucher aufrufen."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:57
+msgid "Search results and date archives are kept out of the index"
+msgstr "Suchergebnisse und Datumsarchive sind vom Index ausgeschlossen"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:57
+msgid "In Content types, set search results and date archives to noindex: they are thin and duplicate your content."
+msgstr "Setze unter „Inhaltstypen“ Suchergebnisse und Datumsarchive auf noindex: Sie sind inhaltsarm und duplizieren deine Inhalte."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:58
+msgid "Breadcrumbs help visitors and search engines"
+msgstr "Breadcrumbs helfen Besuchern und Suchmaschinen"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:58
+msgid "Turn on the Breadcrumbs module and place the shortcode or block in your theme; it also adds breadcrumb data."
+msgstr "Schalte das Modul „Breadcrumbs“ ein und platziere den Shortcode oder Block in deinem Theme; es fügt auch Breadcrumb-Daten hinzu."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:59
+msgid "IndexNow tells Bing and others about new pages at once"
+msgstr "IndexNow informiert Bing und andere sofort über neue Seiten"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:59
+msgid "Turn on the IndexNow module. Google does not use it, but Bing, Yandex and others do."
+msgstr "Schalte das Modul „IndexNow“ ein. Google nutzt es nicht, aber Bing, Yandex und andere schon."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:60
+msgid "llms.txt helps AI assistants understand the site"
+msgstr "Die llms.txt hilft KI-Assistenten, die Website zu verstehen"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:60
+msgid "Turn on the llms.txt module and write a short introduction. It is a new, optional standard."
+msgstr "Schalte das Modul „llms.txt“ ein und schreibe eine kurze Einleitung. Es ist ein neuer, optionaler Standard."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:62
+msgid "hreflang links connect your translations"
+msgstr "hreflang-Links verbinden deine Übersetzungen"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:62
+msgid "A multilingual plugin is active: turn on the Hreflang module so Google shows each visitor the right language."
+msgstr "Ein Mehrsprachigkeits-Plugin ist aktiv: Schalte das Modul „Hreflang“ ein, damit Google jedem Besucher die richtige Sprache anzeigt."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:66
+msgid "Schema.org structured data is on"
+msgstr "Strukturierte Daten nach Schema.org sind eingeschaltet"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:66
+msgid "Turn on the Schema module: it helps Google show rich results (stars, FAQ, products, breadcrumbs)."
+msgstr "Schalte das Modul „Schema“ ein: Es hilft Google, Rich Results anzuzeigen (Sterne, FAQ, Produkte, Breadcrumbs)."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:68
+msgid "The business or person name is set"
+msgstr "Der Name des Unternehmens oder der Person ist festgelegt"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:68
+msgid "In Schema, fill in the name of the organisation or person behind the site: it feeds Google's knowledge panel."
+msgstr "Trage unter „Schema“ den Namen der Organisation oder Person hinter der Website ein: Er speist das Knowledge Panel von Google."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:69
+msgid "A logo is set for the organisation"
+msgstr "Für die Organisation ist ein Logo festgelegt"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:69
+msgid "In Schema, add the address of your logo (square, at least 112 px)."
+msgstr "Füge unter „Schema“ die Adresse deines Logos hinzu (quadratisch, mindestens 112 px)."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:70
+msgid "Social profiles are linked"
+msgstr "Social-Media-Profile sind verknüpft"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:70
+msgid "In Schema, list your social profile addresses, one per line, so search engines connect them to your site."
+msgstr "Liste unter „Schema“ die Adressen deiner Social-Media-Profile auf, eine pro Zeile, damit Suchmaschinen sie mit deiner Website verbinden."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:72
+msgid "Open Graph and Twitter cards are on"
+msgstr "Open Graph und Twitter Cards sind eingeschaltet"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:72
+msgid "In Social, turn on Open Graph: links shared on social networks show a title, description and image."
+msgstr "Schalte unter „Social Media“ Open Graph ein: In sozialen Netzwerken geteilte Links zeigen dann Titel, Beschreibung und Bild."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:73
+msgid "A default share image is set"
+msgstr "Ein Standard-Bild zum Teilen ist festgelegt"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:73
+msgid "In Social, choose a default image (1200 × 630 px). It is used when a page has no image of its own."
+msgstr "Wähle unter „Social Media“ ein Standardbild (1200 × 630 px). Es wird verwendet, wenn eine Seite kein eigenes Bild hat."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:77
+msgid "Images have alt text"
+msgstr "Bilder haben Alternativtext"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:77
+msgid "Turn on the Images module and run the bulk fill, or let the AI autopilot write alt texts. Alt text helps accessibility and image search."
+msgstr "Schalte das Modul „Bilder“ ein und starte das Massen-Ergänzen, oder lass den KI-Autopiloten Alternativtexte schreiben. Alternativtext hilft der Barrierefreiheit und der Bildersuche."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:80
+msgid "Content audit score: %d / 100"
+msgstr "Punktzahl des Inhalts-Audits: %d / 100"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:80
+msgid "Open the Audit tab and fix the problems with the biggest weight first: missing descriptions, orphan pages and thin content."
+msgstr "Öffne den Tab „Audit“ und behebe zuerst die Probleme mit dem größten Gewicht: fehlende Beschreibungen, verwaiste Seiten und dünne Inhalte."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:82
+msgid "The content audit has not been run yet"
+msgstr "Das Inhalts-Audit wurde noch nicht ausgeführt"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:82
+msgid "Open the Audit tab and press \"Run the audit\": it lists the pages with problems."
+msgstr "Öffne den Tab „Audit“ und klicke auf „Audit ausführen“: Er listet die Seiten mit Problemen auf."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:86
+msgid "No broken links found in the last scan"
+msgstr "Beim letzten Scan wurden keine defekten Links gefunden"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:86
+msgid "Open the Links tab, then edit or remove each broken link. They waste visitors' time and crawl budget."
+msgstr "Öffne den Tab „Links“ und bearbeite oder entferne dann jeden defekten Link. Sie verschwenden die Zeit der Besucher und Crawl-Budget."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:88
+msgid "Broken links have not been scanned yet"
+msgstr "Defekte Links wurden noch nicht gescannt"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:88
+msgid "Turn on the Links module and run a scan."
+msgstr "Schalte das Modul „Links“ ein und starte einen Scan."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:90
+msgid "The AI autopilot fills in what is missing"
+msgstr "Der KI-Autopilot ergänzt, was fehlt"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:90
+msgid "Connect an AI service in the AI tab and turn on the autopilot: it writes titles, descriptions, alt texts and schema for new content."
+msgstr "Verbinde im Tab „KI“ einen KI-Dienst und schalte den Autopiloten ein: Er schreibt Titel, Beschreibungen, Alternativtexte und Schema für neue Inhalte."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:93
+msgid "Page cache is on"
+msgstr "Der Seiten-Cache ist eingeschaltet"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:93
+msgid "Turn on the Page cache in Speed. Fast pages rank better and convert better."
+msgstr "Schalte unter „Geschwindigkeit“ den Seiten-Cache ein. Schnelle Seiten ranken besser und konvertieren besser."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:94
+msgid "Images load lazily"
+msgstr "Bilder werden per Lazy-Load geladen"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:94
+msgid "Turn on the Speed module and lazy-load. The first image is left alone so the page shows quickly."
+msgstr "Schalte das Modul „Geschwindigkeit“ und Lazy-Load ein. Das erste Bild bleibt ausgenommen, damit die Seite schnell angezeigt wird."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:95
+msgid "Images are served as WebP or AVIF"
+msgstr "Bilder werden als WebP oder AVIF ausgeliefert"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:95
+msgid "Turn on the WebP / AVIF module: images get much lighter without a visible loss."
+msgstr "Schalte das Modul „WebP / AVIF“ ein: Bilder werden deutlich leichter, ohne sichtbaren Verlust."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:98
+msgid "PageSpeed / Core Web Vitals are connected"
+msgstr "PageSpeed / Core Web Vitals sind verbunden"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:98
+msgid "Create a free PageSpeed API key (the Help tab has the steps) and paste it in the Google tab."
+msgstr "Erstelle einen kostenlosen PageSpeed-API-Schlüssel (die einzelnen Schritte stehen im Tab „Hilfe“) und füge ihn im Tab „Google“ ein."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:99
+msgid "Google Search Console is connected"
+msgstr "Die Google Search Console ist verbunden"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:99
+msgid "Connect Search Console in the Google tab (steps in Help) and submit the sitemap there. It tells you which queries bring visitors and which pages have errors."
+msgstr "Verbinde die Search Console im Tab „Google“ (Schritte in der Hilfe) und reiche dort die Sitemap ein. Sie zeigt dir, welche Suchanfragen Besucher bringen und welche Seiten Fehler haben."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:101
+msgid "Visits are measured (Analytics or Tag Manager)"
+msgstr "Besuche werden gemessen (Analytics oder Tag Manager)"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:101
+msgid "In Tools, paste your GA4 measurement ID or your Tag Manager ID. Without measurement you cannot tell what works."
+msgstr "Füge unter „Werkzeuge“ deine GA4-Mess-ID oder deine Tag-Manager-ID ein. Ohne Messung weißt du nicht, was funktioniert."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:103
+msgid "Tracking tags wait for cookie consent"
+msgstr "Tracking-Tags warten auf die Cookie-Einwilligung"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:103
+msgid "Turn on the Cookies module in strict mode: tags then load only after the visitor accepts. It is required in the EU and the UK, and good practice elsewhere."
+msgstr "Schalte das Modul „Cookies“ im strengen Modus ein: Tags werden dann erst geladen, nachdem der Besucher zugestimmt hat. In der EU und im Vereinigten Königreich ist das vorgeschrieben, anderswo gute Praxis."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:108
+msgid "Products have structured data (price, stock, reviews)"
+msgstr "Produkte haben strukturierte Daten (Preis, Lagerbestand, Bewertungen)"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:108
+msgid "Turn on the WooCommerce and Schema modules: Google can then show price and availability in results."
+msgstr "Schalte die Module „WooCommerce“ und „Schema“ ein: Google kann dann Preis und Verfügbarkeit in den Ergebnissen anzeigen."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:109
+msgid "A product feed feeds Google Merchant Center and Meta"
+msgstr "Ein Produkt-Feed versorgt Google Merchant Center und Meta"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:109
+msgid "Turn on the Product feed module and add its address in Google Merchant Center: your products can appear free in Google Shopping."
+msgstr "Schalte das Modul „Produkt-Feed“ ein und füge seine Adresse im Google Merchant Center hinzu: Deine Produkte können kostenlos in Google Shopping erscheinen."
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:110
+msgid "Short product and category addresses"
+msgstr "Kurze Produkt- und Kategorieadressen"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:110
+msgid "In Shop extras you can remove /product/ and /product-category/ from addresses. Do it before launch, or keep the redirects on."
+msgstr "Unter „Shop-Extras“ kannst du /product/ und /product-category/ aus den Adressen entfernen. Tu das vor dem Launch oder lass die Weiterleitungen eingeschaltet."
+
+#: total-seo-demo/src/Modules/Breadcrumbs/Breadcrumbs.php:25 total-seo-demo/src/Modules/Breadcrumbs/Breadcrumbs.php:27
+msgid "Home"
+msgstr "Startseite"
+
+#: total-seo-demo/src/Modules/Breadcrumbs/Breadcrumbs.php:76
+#, php-format
+msgid "Search: %s"
+msgstr "Suche: %s"
+
+#: total-seo-demo/src/Modules/Breadcrumbs/Breadcrumbs.php:78
+msgid "Page not found"
+msgstr "Seite nicht gefunden"
+
+#: total-seo-demo/src/Modules/Breadcrumbs/Breadcrumbs.php:91
+msgid "Breadcrumb"
+msgstr "Brotkrumennavigation"
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:18
+msgid "Compression (gzip)"
+msgstr "Komprimierung (gzip)"
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:18
+msgid "Compresses HTML, CSS, JavaScript, JSON and SVG."
+msgstr "Komprimiert HTML, CSS, JavaScript, JSON und SVG."
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:19
+msgid "Browser caching"
+msgstr "Browser-Caching"
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:19
+msgid "Long expiry for images, fonts, CSS and JavaScript. Your files must change name when updated (WordPress does this with version numbers)."
+msgstr "Lange Ablaufzeit für Bilder, Schriften, CSS und JavaScript. Deine Dateien müssen bei Aktualisierungen ihren Namen ändern (WordPress macht das mit Versionsnummern)."
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:20
+msgid "Security headers"
+msgstr "Sicherheits-Header"
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:20
+msgid "Adds X-Content-Type-Options, Referrer-Policy and X-Frame-Options."
+msgstr "Fügt X-Content-Type-Options, Referrer-Policy und X-Frame-Options hinzu."
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:21
+msgid "Protect sensitive files"
+msgstr "Sensible Dateien schützen"
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:21
+msgid "Denies web access to wp-config.php, readme.html, license.txt and .log, .sql and .bak files."
+msgstr "Verweigert den Webzugriff auf wp-config.php, readme.html, license.txt sowie .log-, .sql- und .bak-Dateien."
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:22
+msgid "Block xmlrpc.php"
+msgstr "xmlrpc.php blockieren"
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:22
+msgid "Blocks the XML-RPC endpoint. Do not enable it if you use Jetpack or the WordPress mobile app."
+msgstr "Blockiert den XML-RPC-Endpoint. Aktiviere es nicht, wenn du Jetpack oder die mobile WordPress-App nutzt."
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:23
+msgid "Serve WebP/AVIF images"
+msgstr "WebP/AVIF-Bilder ausliefern"
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:23
+msgid "Serves the converted copy of JPEG and PNG images to browsers that support it (needs the WebP / AVIF converter). If you use a CDN, make sure it varies its cache by the Accept header."
+msgstr "Liefert die konvertierte Kopie von JPEG- und PNG-Bildern an Browser aus, die sie unterstützen (benötigt den WebP- / AVIF-Konverter). Wenn du ein CDN nutzt, stelle sicher, dass sein Cache nach dem Accept-Header variiert."
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:126
+msgid "This server does not look like Apache or LiteSpeed, so .htaccess rules would have no effect."
+msgstr "Dieser Server sieht nicht nach Apache oder LiteSpeed aus, daher hätten .htaccess-Regeln keine Wirkung."
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:131
+msgid "The .htaccess file is not writable."
+msgstr "Die .htaccess-Datei ist nicht beschreibbar."
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:137
+msgid "Could not create a backup of .htaccess, so nothing was changed."
+msgstr "Es konnte kein Backup der .htaccess erstellt werden, daher wurde nichts geändert."
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:141
+msgid "Could not write the .htaccess file."
+msgstr "Die .htaccess-Datei konnte nicht geschrieben werden."
+
+#: total-seo-demo/src/Modules/Htaccess/Htaccess.php:145
+msgid "The site returned a server error after the change, so the previous .htaccess was restored."
+msgstr "Die Website hat nach der Änderung einen Serverfehler zurückgegeben, daher wurde die vorherige .htaccess wiederhergestellt."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:59
+msgid "Add item"
+msgstr "Element hinzufügen"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:60
+msgid "Type (any schema.org type)"
+msgstr "Typ (beliebiger schema.org-Typ)"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:61
+msgid "Add property"
+msgstr "Eigenschaft hinzufügen"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:62
+msgid "Property name"
+msgstr "Name der Eigenschaft"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:63
+msgid "Remove"
+msgstr "Entfernen"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:64
+msgid "Loading schema.org vocabulary…"
+msgstr "schema.org-Vokabular wird geladen…"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:65
+msgid "Could not load the schema.org vocabulary. You can still edit the JSON-LD below."
+msgstr "Das schema.org-Vokabular konnte nicht geladen werden. Du kannst das JSON-LD unten trotzdem bearbeiten."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:66
+msgid "Unknown schema.org type."
+msgstr "Unbekannter schema.org-Typ."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:67
+msgid "Variables: %%title%%, %%excerpt%%, %%url%%, %%image%%, %%author%%, %%date_published%%, %%date_modified%%."
+msgstr "Variablen: %%title%%, %%excerpt%%, %%url%%, %%image%%, %%author%%, %%date_published%%, %%date_modified%%."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:68
+msgid "Text"
+msgstr "Text"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:69
+msgid "Yes"
+msgstr "Ja"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:70
+msgid "No"
+msgstr "Nein"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:71
+msgid "— choose —"
+msgstr "— auswählen —"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:83
+msgid "Suggest internal links"
+msgstr "Interne Links vorschlagen"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:84
+msgid "Searching…"
+msgstr "Suche läuft …"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:85
+msgid "No related content found."
+msgstr "Keine verwandten Inhalte gefunden."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:87
+msgid "Copied"
+msgstr "Kopiert"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:88
+msgid "anchor text"
+msgstr "Linktext"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:107
+msgid "Write with AI"
+msgstr "Mit KI schreiben"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:108
+msgid "Writing…"
+msgstr "Wird geschrieben…"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:123
+msgid "SEO"
+msgstr "SEO"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:124
+msgid "Readability"
+msgstr "Lesbarkeit"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:130 total-seo-demo/src/Modules/Metabox/Metabox.php:214
+msgid "Scripts"
+msgstr "Skripte"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:132
+msgid "Advanced"
+msgstr "Erweitert"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:136 total-seo-demo/src/Modules/Metabox/TermFields.php:27
+msgid "Focus keyword"
+msgstr "Fokus-Keyword"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:145 total-seo-demo/src/Modules/Metabox/TermFields.php:28
+msgid "SEO title"
+msgstr "SEO-Titel"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:148 total-seo-demo/src/Modules/Metabox/TermFields.php:29
+msgid "Meta description"
+msgstr "Meta-Beschreibung"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:150
+#, php-format
+msgid "Leave title and description empty to use the automatic defaults (shown as placeholder). Variables: %%title%%, %%sitename%%, %%sep%%, %%excerpt%%, %%category%%."
+msgstr "Lass Titel und Beschreibung leer, um die automatischen Standardwerte zu verwenden (als Platzhalter angezeigt). Variablen: %%title%%, %%sitename%%, %%sep%%, %%excerpt%%, %%category%%."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:159
+msgid "Social title"
+msgstr "Social-Titel"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:161
+msgid "Social description"
+msgstr "Social-Beschreibung"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:163
+msgid "Social image"
+msgstr "Social-Bild"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:166
+msgid "Empty fields fall back to the SEO title, the meta description and the featured image."
+msgstr "Leere Felder greifen auf den SEO-Titel, die Meta-Beschreibung und das Beitragsbild zurück."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:172
+msgid "No structured data for this content"
+msgstr "Keine strukturierten Daten für diesen Inhalt"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:173
+msgid "Without custom items, the default for this content type is used (see Total SEO → Schema). Add items to replace it. Any schema.org type is available."
+msgstr "Ohne eigene Elemente wird der Standard für diesen Inhaltstyp verwendet (siehe Total SEO → Schema). Füge Elemente hinzu, um ihn zu ersetzen. Jeder schema.org-Typ ist verfügbar."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:175
+msgid "JSON-LD (advanced)"
+msgstr "JSON-LD (erweitert)"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:188
+msgid "Search engine visibility"
+msgstr "Sichtbarkeit in Suchmaschinen"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:190
+msgid "Default for this content type"
+msgstr "Standard für diesen Inhaltstyp"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:191
+msgid "Always index"
+msgstr "Immer indexieren"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:192
+msgid "Do not index (noindex)"
+msgstr "Nicht indexieren (noindex)"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:194
+msgid "Do not follow links (nofollow)"
+msgstr "Links nicht verfolgen (nofollow)"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:196
+msgid "Include in llms.txt as a key page"
+msgstr "Als wichtige Seite in llms.txt aufnehmen"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:198
+msgid "Canonical URL"
+msgstr "Canonical-URL"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:209
+msgid "Turn off scripts and styles that this page does not need. Open the page on the site while logged in so they appear here. Test the page afterwards: some scripts are needed by others."
+msgstr "Deaktiviere Skripte und Styles, die diese Seite nicht braucht. Öffne die Seite auf der Website, während du angemeldet bist, damit sie hier erscheinen. Teste die Seite danach: Einige Skripte werden von anderen benötigt."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:211
+msgid "Test mode: changes only affect administrators who are logged in."
+msgstr "Testmodus: Änderungen betreffen nur angemeldete Administratoren."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:214
+msgid "Styles"
+msgstr "Styles"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:242
+msgid "Nothing detected yet. View this page on the site while logged in, then reload this screen."
+msgstr "Noch nichts erkannt. Rufe diese Seite auf der Website auf, während du angemeldet bist, und lade dann diesen Bildschirm neu."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:314
+msgid "Good"
+msgstr "Gut"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:315
+msgid "Needs improvement"
+msgstr "Verbesserungsbedürftig"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:316
+msgid "Problems found"
+msgstr "Gefundene Probleme"
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:317
+msgid "Set a focus keyword to get SEO recommendations."
+msgstr "Lege ein Fokus-Keyword fest, um SEO-Empfehlungen zu erhalten."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:318
+msgid "The focus keyword appears in the SEO title."
+msgstr "Das Fokus-Keyword kommt im SEO-Titel vor."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:319
+msgid "The focus keyword does not appear in the SEO title."
+msgstr "Das Fokus-Keyword kommt nicht im SEO-Titel vor."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:320
+msgid "The focus keyword appears in the meta description."
+msgstr "Das Fokus-Keyword kommt in der Meta-Beschreibung vor."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:321
+msgid "The focus keyword does not appear in the meta description."
+msgstr "Das Fokus-Keyword kommt nicht in der Meta-Beschreibung vor."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:322
+msgid "The focus keyword appears in the URL slug."
+msgstr "Das Fokus-Keyword kommt im URL-Slug vor."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:323
+msgid "The focus keyword does not appear in the URL slug."
+msgstr "Das Fokus-Keyword kommt nicht im URL-Slug vor."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:324
+msgid "The focus keyword appears in the first paragraph."
+msgstr "Das Fokus-Keyword kommt im ersten Absatz vor."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:325
+msgid "The focus keyword does not appear in the first paragraph."
+msgstr "Das Fokus-Keyword kommt nicht im ersten Absatz vor."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:326
+msgid "The focus keyword appears in a subheading."
+msgstr "Das Fokus-Keyword kommt in einer Zwischenüberschrift vor."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:327
+msgid "The focus keyword does not appear in any subheading (H2 to H6)."
+msgstr "Das Fokus-Keyword kommt in keiner Zwischenüberschrift (H2 bis H6) vor."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:328
+msgid "The focus keyword appears in an image alt text."
+msgstr "Das Fokus-Keyword kommt in einem Bild-Alternativtext vor."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:329
+msgid "The focus keyword does not appear in any image alt text."
+msgstr "Das Fokus-Keyword kommt in keinem Bild-Alternativtext vor."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:330
+#, php-format
+msgid "Keyword density is %s per 100 words (recommended: 0.5 to 2.5)."
+msgstr "Die Keyword-Dichte beträgt %s pro 100 Wörter (empfohlen: 0,5 bis 2,5)."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:331
+#, php-format
+msgid "Keyword density is %s per 100 words. Use the keyword a bit more (recommended: 0.5 to 2.5)."
+msgstr "Die Keyword-Dichte beträgt %s pro 100 Wörter. Verwende das Keyword etwas öfter (empfohlen: 0,5 bis 2,5)."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:332
+#, php-format
+msgid "Keyword density is %s per 100 words. This looks like keyword stuffing (recommended: 0.5 to 2.5)."
+msgstr "Die Keyword-Dichte beträgt %s pro 100 Wörter. Das sieht nach Keyword-Stuffing aus (empfohlen: 0,5 bis 2,5)."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:333
+#, php-format
+msgid "The SEO title length (%s characters) is good."
+msgstr "Die Länge des SEO-Titels (%s Zeichen) ist gut."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:334
+#, php-format
+msgid "The SEO title is short (%s characters). Aim for 30 to 60."
+msgstr "Der SEO-Titel ist kurz (%s Zeichen). Ziel: 30 bis 60."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:335
+#, php-format
+msgid "The SEO title is long (%s characters) and may be cut off. Aim for 30 to 60."
+msgstr "Der SEO-Titel ist lang (%s Zeichen) und wird eventuell abgeschnitten. Ziel: 30 bis 60."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:336
+#, php-format
+msgid "The meta description length (%s characters) is good."
+msgstr "Die Länge der Meta-Beschreibung (%s Zeichen) ist gut."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:337
+msgid "No meta description set: one is generated from your content."
+msgstr "Keine Meta-Beschreibung festgelegt: Eine wird aus deinem Inhalt erzeugt."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:338
+#, php-format
+msgid "The meta description is short (%s characters). Aim for 120 to 160."
+msgstr "Die Meta-Beschreibung ist kurz (%s Zeichen). Ziel: 120 bis 160."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:339
+#, php-format
+msgid "The meta description is long (%s characters) and may be cut off. Aim for 120 to 160."
+msgstr "Die Meta-Beschreibung ist lang (%s Zeichen) und wird eventuell abgeschnitten. Ziel: 120 bis 160."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:340
+#, php-format
+msgid "The text has %s words."
+msgstr "Der Text hat %s Wörter."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:341
+#, php-format
+msgid "The text has %s words. Aim for at least 300."
+msgstr "Der Text hat %s Wörter. Ziel: mindestens 300."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:342
+#, php-format
+msgid "The text has only %s words. Aim for at least 300."
+msgstr "Der Text hat nur %s Wörter. Ziel: mindestens 300."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:343
+msgid "The text contains internal links."
+msgstr "Der Text enthält interne Links."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:344
+msgid "Add at least one internal link."
+msgstr "Füge mindestens einen internen Link hinzu."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:345
+msgid "The text contains external links."
+msgstr "Der Text enthält externe Links."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:346
+msgid "Consider linking to a trustworthy external source."
+msgstr "Erwäge, auf eine vertrauenswürdige externe Quelle zu verlinken."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:347
+msgid "The text contains images, all with alt text."
+msgstr "Der Text enthält Bilder, alle mit Alternativtext."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:348
+msgid "Add at least one image."
+msgstr "Füge mindestens ein Bild hinzu."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:349
+#, php-format
+msgid "%s images have no alt text."
+msgstr "%s Bilder haben keinen Alternativtext."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:350
+msgid "The text is too short to analyse readability."
+msgstr "Der Text ist zu kurz, um die Lesbarkeit zu analysieren."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:351
+#, php-format
+msgid "Sentence length is good (%s of %s sentences are longer than 20 words)."
+msgstr "Die Satzlänge ist gut (%s von %s Sätzen sind länger als 20 Wörter)."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:352
+#, php-format
+msgid "Some sentences are long (%s of %s are longer than 20 words). Try to shorten a few."
+msgstr "Einige Sätze sind lang (%s von %s sind länger als 20 Wörter). Versuche, ein paar zu kürzen."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:353
+#, php-format
+msgid "Too many long sentences (%s of %s are longer than 20 words). Shorten them."
+msgstr "Zu viele lange Sätze (%s von %s sind länger als 20 Wörter). Kürze sie."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:354
+msgid "No paragraph is longer than 150 words."
+msgstr "Kein Absatz ist länger als 150 Wörter."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:355
+#, php-format
+msgid "%s paragraphs are longer than 150 words. Split them."
+msgstr "%s Absätze sind länger als 150 Wörter. Teile sie auf."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:356
+msgid "The text is well structured with subheadings."
+msgstr "Der Text ist mit Zwischenüberschriften gut strukturiert."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:357
+#, php-format
+msgid "Add subheadings to break up the text (a text of this length needs at least %s)."
+msgstr "Füge Zwischenüberschriften hinzu, um den Text aufzulockern (ein Text dieser Länge braucht mindestens %s)."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:358
+#, php-format
+msgid "Reading ease score is %s (approximate): easy to read."
+msgstr "Der Lesbarkeitswert beträgt %s (ungefähr): leicht lesbar."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:359
+#, php-format
+msgid "Reading ease score is %s (approximate): fairly difficult. Use shorter words and sentences."
+msgstr "Der Lesbarkeitswert beträgt %s (ungefähr): ziemlich schwierig. Verwende kürzere Wörter und Sätze."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:360
+#, php-format
+msgid "Reading ease score is %s (approximate): difficult. Use shorter words and sentences."
+msgstr "Der Lesbarkeitswert beträgt %s (ungefähr): schwierig. Verwende kürzere Wörter und Sätze."
+
+#: total-seo-demo/src/Modules/Metabox/Metabox.php:361
+msgid "characters"
+msgstr "Zeichen"
+
+#: total-seo-demo/src/Modules/Metabox/TermFields.php:41
+msgid "Search engines"
+msgstr "Suchmaschinen"
+
+#: total-seo-demo/src/Modules/Metabox/TermFields.php:42
+msgid "Default"
+msgstr "Standard"
+
+#: total-seo-demo/src/Modules/Metabox/TermFields.php:43
+msgid "Do not index"
+msgstr "Nicht indexieren"
+
+#: total-seo-demo/src/Modules/Metabox/TermFields.php:44
+msgid "Index"
+msgstr "Indexieren"
+
+#: total-seo-demo/src/Modules/Metabox/TermFields.php:45
+msgid "Empty fields are filled in by the AI autopilot if it is on. Variables such as %%term%% work in the title."
+msgstr "Leere Felder füllt der KI-Autopilot aus, wenn er aktiv ist. Im Titel funktionieren Variablen wie %%term%%."
+
+#: total-seo-demo/src/Modules/Redirects/Redirects.php:177
+msgid "The source URL is required."
+msgstr "Die Quell-URL ist erforderlich."
+
+#: total-seo-demo/src/Modules/Redirects/Redirects.php:185
+msgid "The target URL is required."
+msgstr "Die Ziel-URL ist erforderlich."
+
+#: total-seo-demo/src/Modules/Redirects/Redirects.php:193
+msgid "The regular expression is not valid."
+msgstr "Der reguläre Ausdruck ist ungültig."
+
+#: total-seo-demo/src/Modules/Redirects/Redirects.php:200
+msgid "Source and target are the same."
+msgstr "Quelle und Ziel sind identisch."
+
+#: total-seo-demo/src/Modules/Redirects/Redirects.php:204
+msgid "A redirect for that URL already exists."
+msgstr "Für diese URL existiert bereits eine Weiterleitung."
+
+#: total-seo-demo/total-seo-demo.php:25
+msgid "Total SEO is already active from another folder (for example the complete bundle). Deactivate one of them."
+msgstr "Total SEO ist bereits aus einem anderen Ordner aktiv (zum Beispiel dem Komplettpaket). Deaktiviere eines von beiden."
+
+#: total-seo-demo/src/Admin/Admin.php:606
+#, php-format
+msgid "%d image has no alt text."
+msgid_plural "%d images have no alt text."
+msgstr[0] "%d Bild hat keinen Alternativtext."
+msgstr[1] "%d Bilder haben keinen Alternativtext."
+
+#: total-seo-demo/src/Admin/Admin.php:657
+#, php-format
+msgid "%d setting imported."
+msgid_plural "%d settings imported."
+msgstr[0] "%d Einstellung importiert."
+msgstr[1] "%d Einstellungen importiert."
+
+#: total-seo-demo/src/Admin/Runner.php:42
+#, php-format
+msgid "%d image updated."
+msgid_plural "%d images updated."
+msgstr[0] "%d Bild aktualisiert."
+msgstr[1] "%d Bilder aktualisiert."
+
+#: total-seo-demo/src/Admin/Runner.php:48 total-seo-demo/src/Admin/Runner.php:53
+#, php-format
+msgid "%d item filled in."
+msgid_plural "%d items filled in."
+msgstr[0] "%d Eintrag ergänzt."
+msgstr[1] "%d Einträge ergänzt."
+
+#: total-seo-demo/src/Admin/Runner.php:66
+#, php-format
+msgid "%d post imported."
+msgid_plural "%d posts imported."
+msgstr[0] "%d Beitrag importiert."
+msgstr[1] "%d Beiträge importiert."
+
+#: total-seo-demo/src/Demo.php:85
+#, php-format
+msgid "Total SEO demo: %d day left."
+msgid_plural "Total SEO demo: %d days left."
+msgstr[0] "Total-SEO-Demo: noch %d Tag."
+msgstr[1] "Total-SEO-Demo: noch %d Tage."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:151
+#, php-format
+msgid "%d page checked."
+msgid_plural "%d pages checked."
+msgstr[0] "%d Seite geprüft."
+msgstr[1] "%d Seiten geprüft."
+
+#: total-seo-demo/src/Modules/Audit/Audit.php:156
+#, php-format
+msgid "%d page checked…"
+msgid_plural "%d pages checked…"
+msgstr[0] "%d Seite geprüft…"
+msgstr[1] "%d Seiten geprüft…"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:48
+#, php-format
+msgid "%d page has no meta description"
+msgid_plural "%d pages have no meta description"
+msgstr[0] "%d Seite hat keine Meta-Beschreibung"
+msgstr[1] "%d Seiten haben keine Meta-Beschreibung"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:50
+#, php-format
+msgid "%d page shares its title with another"
+msgid_plural "%d pages share their title with another"
+msgstr[0] "%d Seite teilt ihren Titel mit einer anderen"
+msgstr[1] "%d Seiten teilen ihren Titel mit anderen"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:77
+#, php-format
+msgid "%d image has no alt text"
+msgid_plural "%d images have no alt text"
+msgstr[0] "%d Bild hat keinen Alternativtext"
+msgstr[1] "%d Bilder haben keinen Alternativtext"
+
+#: total-seo-demo/src/Modules/Audit/Checklist.php:86
+#, php-format
+msgid "%d broken link"
+msgid_plural "%d broken links"
+msgstr[0] "%d defekter Link"
+msgstr[1] "%d defekte Links"
+
